@@ -119,6 +119,7 @@ import IEANTN.Nodes.MT.v3.Challenge
 import IEANTN.Nodes.MTY.v1.Challenge
 import IEANTN.Nodes.MontgomeryVaughan1973.v1.Challenge
 import IEANTN.Nodes.MontgomeryVaughan1973.v1.Examples
+import IEANTN.Nodes.OliveiraESilva2014.v1.Tables
 import IEANTN.Nodes.OliveiraESilva2014.v1.Challenge
 import IEANTN.Nodes.OliveiraESilva2014.v1.Examples
 import IEANTN.Nodes.Patel2020.v1.Challenge
@@ -138,6 +139,7 @@ import IEANTN.Nodes.Ramare1995.v1.Challenge
 import IEANTN.Nodes.Ramare1995.v2.Challenge
 import IEANTN.Nodes.RamareSaouter2003.v1.Challenge
 import IEANTN.Nodes.RamareSaouter2003.v1.Examples
+import IEANTN.Nodes.RamareSaouter2003.v2.Challenge
 import IEANTN.Nodes.Richstein2001.v1.Challenge
 import IEANTN.Nodes.Richstein2001.v1.Examples
 import IEANTN.Nodes.Rosser1941.v1.Challenge
