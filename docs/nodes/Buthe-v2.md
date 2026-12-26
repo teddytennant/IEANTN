@@ -65,7 +65,7 @@ noncomputable def lemma_3_bounds : Prop :=
 | Evidence | refuted (`none-yet`) |
 | Sources traced | none |
 | Assumes | nothing recorded |
-| Assumed by | [`Buthe.v1.theorem_2_li_minus_pi`](Buthe-v1.md#theorem_2_li_minus_pi) |
+| Assumed by | nothing yet |
 
 **Justification `unjustified`** — **designated** — none-yet
 
@@ -76,22 +76,16 @@ noncomputable def lemma_3_bounds : Prop :=
 **Lemma 3, the positivity clause.** For every `T`, if `t − θ(t) > 0` throughout `[2, T]` then
 `li(t) − π(t) > 0` throughout `[2, T]`.
 
-Stated by Büthe as "Furthermore, the implication … holds", and it is the vehicle for Theorem 2's
-(1.10): his (1.7) gives `x − θ(x) > 0.05√x > 0` on `[1, 10¹⁹]`, and this converts that into
-`li(x) − π(x) > 0` on the same range — which is the new lower bound for the Skewes number that the
-paper advertises.
+In Büthe's dissertation, Corollary 5.3 (p. 81) cites (5.6) to establish `θ(x) < x` up to `10⁸`
+before applying this implication. In arXiv:1511.02032v2, (1.7) supplies the hypothesis on the
+whole interval. Taking `T = 10¹⁹` gives (1.10).
 
-The proof of Theorem 2 attributes (1.10) to "(1.7) and [14, Theorem 19]", where [14] is
-Rosser–Schoenfeld's *Approximate formulas for some functions of prime numbers*, Illinois J. Math.
-**6** (1962) — **not** the Rosser–Schoenfeld paper this network holds, which is *Sharper bounds*,
-Math. Comp. **29** (1975). Whether that citation is an alternative route or supplies a step inside
-this clause has not been determined here; what is certain is that this clause has exactly the shape
-(1.7) ⟹ (1.10) needs.
-
-Büthe's own proof of it takes `a = 10` in his identity (6.17), using
-`π(10) − li(10) + (10 − θ(10))/log 10 > 0.1` — that is `lemma3A 10 > 0.1`, a finite check stated on
-`ButheNumerics.v1`. So a solution proving this conclusion will need that as a hypothesis or will
-have to establish it.
+For the positivity clause itself, Büthe takes `a = 10` in (6.17). For `10 ≤ x ≤ T`,
+`li(x) − π(x)` is the sum of `(x − θ(x))/log x`, the integral of
+`(t − θ(t))/(t log²t)` from 10 to `x`, and `−A(10)`. The first term is positive by
+hypothesis, the integral is nonnegative, and `−A(10) > 0.1` is the corrected bound recorded in
+`ButheNumerics.v3.neg_lemma_3_constant_gt_at_10`. Büthe treats `[2, 10]` separately in the
+dissertation's proof of Lemma 5.3.
 
 ```lean
 def lemma_3_positivity : Prop :=
@@ -103,28 +97,35 @@ def lemma_3_positivity : Prop :=
 |---|---|
 | Lean name | `Buthe.v2.lemma_3_positivity` |
 | Challenge | `Buthe.v2.challenge_lemma_3_positivity` |
-| Source | [Conclusions.lean](https://github.com/teorth/IEANTN/blob/main/IEANTN/Nodes/Buthe/v2/Conclusions.lean#L121) |
-| Evidence | unjustified (`none-yet`) |
+| Source | [Conclusions.lean](https://github.com/teorth/IEANTN/blob/main/IEANTN/Nodes/Buthe/v2/Conclusions.lean#L115) |
+| Evidence | bridged (`bridged`) |
 | Sources traced | none |
 | Assumes | nothing recorded |
 | Assumed by | [`Buthe.v1.theorem_2_li_gt_pi`](Buthe-v1.md#theorem_2_li_gt_pi) |
 
-**Justification `unjustified`** — **designated** — none-yet
+**Justification `unjustified`** — none-yet
 
-> No proof yet. Imports `none`, for the same reason as the estimate above. This is the lemma's "Furthermore" clause and it is the vehicle for Theorem 2's (1.10): Buthe's (1.7) gives x - theta(x) > 0.05 sqrt x > 0 on [1, 10^19], and this converts that into li(x) - pi(x) > 0 there, which is the new Skewes lower bound the paper advertises. Buthe proves it by taking a = 10 in (6.17), using pi(10) - li(10) + (10 - theta(10))/log 10 > 0.1 -- stated as ButheNumerics.v1.lemma_3_constant_gt_at_10, and needed as a hypothesis or established en route. The proof of Theorem 2 attributes (1.10) to "(1.7) and [14, Theorem 19]", where [14] is Rosser-Schoenfeld's Approximate formulas, Illinois J. Math. 6 (1962) -- NOT the Rosser-Schoenfeld paper this network holds, which is Sharper bounds, Math. Comp. 29 (1975). Whether that citation is an alternative route or a step inside this clause has not been determined here.
+> Büthe applies (6.17) at a = 10 in the proof of this clause. For 10 <= x <= T, x - theta(x) > 0 makes the endpoint term positive and the integral nonnegative. The constant enters as -A(10), whose corrected sign is recorded in ButheNumerics.v3.neg_lemma_3_constant_gt_at_10 (#260). On p. 81 of his dissertation Büthe treats [2, 10] separately in the proof of Lemma 5.3. The Rosser-Schoenfeld citation appears in the ensuing application, Corollary 5.3, to establish the small-x theta hypothesis. See the note on Buthe.v1.theorem_2_li_gt_pi.
+
+**Justification `from-v6`** — **designated** — bridged
+  
+  Bridged from Buthe.v6.lemma_3_positivity via `IEANTN/Bridges/Buthe/V6ToV2.lean`.
+
+> Designated. Buthe.v6.lemma_3_positivity is the same statement, imports nothing, and carries a receipt, so this conclusion has no unverified leaf.
 
 ## Limitations
 
 Recorded by the node itself, not derived.
 
 - Neither conclusion is proved. Both are stated so that they CAN be proved: they import nothing, so a Lean solution is their whole justification, and nothing numerical stands in the way.
-- Proving these does not by itself discharge Buthe.v1's (1.9) and (1.10). Each also needs a finite check from ButheNumerics.v1 -- A(1500) <= 0 for (1.9), A(10) > 0.1 for (1.10) -- and (1.9) needs the range below 10^7, which Lemma 3 does not cover and the paper checks directly.
+- Proving these does not by itself discharge Buthe.v1's (1.9) and (1.10). Each also needs a finite check from ButheNumerics.v1 -- A(1500) <= 0 for (1.9), A(10) > 0.1 for (1.10) -- and (1.9) needs the range below 10^7, which Lemma 3 does not cover and the paper checks directly. That A(1500) <= 0 is the right check only under the printed sign; with the sign corrected (Buthe.v3) (1.9) needs a lower bound on A(1500) instead, see the note on Buthe.v1.theorem_2_li_minus_pi.
 - The lemma is stated at the paper's own generality, with a and b as parameters. It is NOT stated in the more useful form "given an admissible classical bound on E_theta, conclude one on E_pi", which is what FKS2.v2's pipelines do. Converting between the two shapes is real work and is deliberately not attempted here.
 - No novelty is claimed. The results are Buthe's.
 
 ## How this node was made
 
 - **agent** (Claude Opus 5 (Anthropic)) — Read the paper's proof of Theorem 2 to find which of its equations are derived rather than computed, identified Lemma 3 as the vehicle for both, and stated the lemma's two parts for arbitrary parameters, under the direction of the maintainer. No proof is claimed.
+- **agent** (Claude Opus 5.5 (Anthropic)) — Wrote the identity bridge from the verified Buthe.v6.lemma_3_positivity and designated it.
 
 ---
 

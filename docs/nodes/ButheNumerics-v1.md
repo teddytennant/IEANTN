@@ -53,11 +53,11 @@ noncomputable def lemma_3_constant_nonpos : Prop :=
 |---|---|
 | Lean name | `ButheNumerics.v1.lemma_3_constant_nonpos` |
 | Challenge | `ButheNumerics.v1.challenge_lemma_3_constant_nonpos` |
-| Source | [Conclusions.lean](https://github.com/teorth/IEANTN/blob/main/IEANTN/Nodes/ButheNumerics/v1/Conclusions.lean#L106) |
+| Source | [Conclusions.lean](https://github.com/teorth/IEANTN/blob/main/IEANTN/Nodes/ButheNumerics/v1/Conclusions.lean#L107) |
 | Evidence | bridged (`bridged`) |
 | Sources traced | none |
 | Assumes | nothing recorded |
-| Assumed by | [`Buthe.v1.theorem_2_li_minus_pi`](Buthe-v1.md#theorem_2_li_minus_pi) |
+| Assumed by | nothing yet |
 
 **Justification `buthe-computation`** — numerical, Lemma 3 and the proof of Theorem 2, equation (1.9); the choice a = 1500
 
@@ -79,8 +79,10 @@ Lemma 3 gives (1.9) only for `10⁷ ≤ x ≤ 10¹⁹`; below `10⁷` the paper 
 have again been checked directly". That direct check is a separate claim from the analysis, and
 this is it.
 
-Stating it means `Buthe.v1.theorem_2_li_minus_pi` becomes a claim with all of its inputs written
-down: this conclusion on `[2, 10⁷]`, and Lemma 3 applied to (1.6) above it.
+The paper derives (1.9) above `10⁷` from Lemma 3 applied to (1.6). With Lemma 3's sign corrected
+(#268) and (1.6)'s `1.95` replaced by the preprint's `1.94` (`Buthe.v4`), that derivation closes
+only from about `2.96 · 10⁷`, so `Buthe.v1.theorem_2_li_minus_pi` also needs a direct check past
+this range; see its note.
 
 Carries a `margin 0` factor — see `IEANTN.margin`.
 
@@ -96,11 +98,11 @@ noncomputable def li_minus_pi_below_1e7 : Prop :=
 |---|---|
 | Lean name | `ButheNumerics.v1.li_minus_pi_below_1e7` |
 | Challenge | `ButheNumerics.v1.challenge_li_minus_pi_below_1e7` |
-| Source | [Conclusions.lean](https://github.com/teorth/IEANTN/blob/main/IEANTN/Nodes/ButheNumerics/v1/Conclusions.lean#L121) |
+| Source | [Conclusions.lean](https://github.com/teorth/IEANTN/blob/main/IEANTN/Nodes/ButheNumerics/v1/Conclusions.lean#L124) |
 | Evidence | computation (`numerical`) |
 | Sources traced | none |
 | Assumes | nothing recorded |
-| Assumed by | [`Buthe.v1.theorem_2_li_minus_pi`](Buthe-v1.md#theorem_2_li_minus_pi) |
+| Assumed by | [`Buthe.v1.theorem_2_li_minus_pi`](Buthe-v1.md#theorem_2_li_minus_pi), [`ButheTheorem2Pi.v1.theorem_2_li_minus_pi`](ButheTheorem2Pi-v1.md#theorem_2_li_minus_pi) |
 
 **Justification `buthe-computation`** — **designated** — numerical, Proof of Theorem 2, equation (1.9) -- "the remaining values have again been checked directly"
 
@@ -146,7 +148,7 @@ noncomputable def lemma_3_constant_gt_at_10 : Prop :=
 |---|---|
 | Lean name | `ButheNumerics.v1.lemma_3_constant_gt_at_10` |
 | Challenge | `ButheNumerics.v1.challenge_lemma_3_constant_gt_at_10` |
-| Source | [Conclusions.lean](https://github.com/teorth/IEANTN/blob/main/IEANTN/Nodes/ButheNumerics/v1/Conclusions.lean#L155) |
+| Source | [Conclusions.lean](https://github.com/teorth/IEANTN/blob/main/IEANTN/Nodes/ButheNumerics/v1/Conclusions.lean#L158) |
 | Evidence | refuted (`numerical`) |
 | Sources traced | none |
 | Assumes | nothing recorded |
@@ -181,11 +183,11 @@ def eq_6_2 : Prop :=
 |---|---|
 | Lean name | `ButheNumerics.v1.eq_6_2` |
 | Challenge | `ButheNumerics.v1.challenge_eq_6_2` |
-| Source | [Conclusions.lean](https://github.com/teorth/IEANTN/blob/main/IEANTN/Nodes/ButheNumerics/v1/Conclusions.lean#L169) |
+| Source | [Conclusions.lean](https://github.com/teorth/IEANTN/blob/main/IEANTN/Nodes/ButheNumerics/v1/Conclusions.lean#L172) |
 | Evidence | computation (`numerical`) |
 | Sources traced | none |
 | Assumes | nothing recorded |
-| Assumed by | nothing yet |
+| Assumed by | [`ButheNumericsPi.v1.li_minus_pi_below_1e7`](ButheNumericsPi-v1.md#li_minus_pi_below_1e7), [`ButheNumericsRiemannPi.v1.li_minus_riemann_pi_below_1e7`](ButheNumericsRiemannPi-v1.md#li_minus_riemann_pi_below_1e7), [`ButheTable2.v1.table_2_interval_bounds`](ButheTable2-v1.md#table_2_interval_bounds), [`ButheTheorem2.v1.theorem_2_psi`](ButheTheorem2-v1.md#theorem_2_psi), [`ButheTheorem2.v1.theorem_2_theta_lower`](ButheTheorem2-v1.md#theorem_2_theta_lower), [`ButheTheorem2Pi.v1.theorem_2_li_minus_pi`](ButheTheorem2Pi-v1.md#theorem_2_li_minus_pi), [`ButheTheorem2RiemannPi.v1.theorem_2_li_minus_riemann_pi`](ButheTheorem2RiemannPi-v1.md#theorem_2_li_minus_riemann_pi), [`Dusart2018Prop54.v1.proposition_5_4`](Dusart2018Prop54-v1.md#proposition_5_4), [`Schoenfeld1976PsiLog.v1.psi_log_5_5a`](Schoenfeld1976PsiLog-v1.md#psi_log_5_5a), [`Schoenfeld1976PsiLog.v1.psi_log_lower_5_5b`](Schoenfeld1976PsiLog-v1.md#psi_log_lower_5_5b) |
 
 **Justification `buthe-computation`** — **designated** — numerical, Equation (6.2)
 
@@ -214,11 +216,11 @@ noncomputable def li_minus_riemann_pi_below_1e7 : Prop :=
 |---|---|
 | Lean name | `ButheNumerics.v1.li_minus_riemann_pi_below_1e7` |
 | Challenge | `ButheNumerics.v1.challenge_li_minus_riemann_pi_below_1e7` |
-| Source | [Conclusions.lean](https://github.com/teorth/IEANTN/blob/main/IEANTN/Nodes/ButheNumerics/v1/Conclusions.lean#L183) |
+| Source | [Conclusions.lean](https://github.com/teorth/IEANTN/blob/main/IEANTN/Nodes/ButheNumerics/v1/Conclusions.lean#L186) |
 | Evidence | computation (`numerical`) |
 | Sources traced | none |
 | Assumes | nothing recorded |
-| Assumed by | nothing yet |
+| Assumed by | [`ButheTheorem2RiemannPi.v1.theorem_2_li_minus_riemann_pi`](ButheTheorem2RiemannPi-v1.md#theorem_2_li_minus_riemann_pi) |
 
 **Justification `buthe-computation`** — **designated** — numerical, Proof of Theorem 2, equation (1.8) -- direct check below 10^7
 
@@ -229,7 +231,7 @@ noncomputable def li_minus_riemann_pi_below_1e7 : Prop :=
 Recorded by the node itself, not derived.
 
 - Both are finite computations asserted on the paper's authority. Neither is proved in Lean here and neither check has been re-run.
-- `lemma_3_constant_nonpos` is inferred from the paper's use of Lemma 3 rather than displayed by the paper. If Buthe's proof of (1.9) turns out to handle the A term some other way, this conclusion is still true but stops being the right hypothesis, and the derivation recorded on Buthe.v1.theorem_2_li_minus_pi would need revising.
+- `lemma_3_constant_nonpos` is inferred from the paper's use of Lemma 3 rather than displayed by the paper. With Lemma 3's sign corrected (#268) it is no longer the fact (1.9) needs, and Buthe.v1.theorem_2_li_minus_pi no longer imports it; see the note there.
 - `li_minus_pi_below_1e7` carries an `IEANTN.margin` factor at index 0, where the factor is 1. It says exactly what it says without it; the site marks a number whose provenance is a computation. `lemma_3_constant_nonpos` deliberately carries no such site, because its bound is 0 and a multiplicative margin cannot loosen 0.
 - Both `lemma_3_constant_nonpos` and `lemma_3_constant_gt_at_10` are the same functional A(a) = pi(a) - li(a) + (a - theta(a))/log a at two different points, asserted with opposite signs. That is correct -- A varies with a -- but it is the kind of pair that invites a misreading, so they are stated separately rather than as one parameterised claim.
 - The direct check behind (1.8) below 10^7 is stated here as li_minus_riemann_pi_below_1e7. The paper's Table 2 (the input to (1.8) above 10^7) and the direct checks behind (1.5), (1.6) and (1.7) remain elsewhere or unstated: those equations are consumed as stated on Buthe.v1 rather than derived here.

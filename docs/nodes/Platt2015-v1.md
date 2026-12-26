@@ -40,7 +40,7 @@ def rh_up_to : Prop :=
 | Evidence | computation (`numerical`) |
 | Sources traced | traced |
 | Assumes | nothing recorded |
-| Assumed by | [`MT.v1.zero_free_region`](MT-v1.md#zero_free_region) |
+| Assumed by | [`MT.v1.zero_free_region`](MT-v1.md#zero_free_region), [`Trudgian2016.v1.theorem_1_theta`](Trudgian2016-v1.md#theorem_1_theta) |
 
 **Justification `platt-paper`** — **designated** — numerical, Section 7 ("The Computation"), the zero computation the paper reports
 
@@ -52,12 +52,19 @@ def rh_up_to : Prop :=
 
 > A second, independent ground, and the place where 'same computation, two papers' stops being prose. RiemannHypothesisUpTo is antitone in its height, so Platt2017.v1's 3.0610046e10 implies this node's 3.06e10; the bridge is four lines and is compiled by the core build, so it cannot silently stop being a proof. NOT designated: the direct justification above rests on this node's own paper, while this one would route trust through another node. Its value is that the relationship is checked on every push.
 
+**Justification `bridge-from-platttrudgian`** — bridged
+  
+  Bridged from PlattTrudgian.v1.rh_up_to via `IEANTN/Bridges/Platt/PlattTrudgianToHistoric.lean`.
+
+> Spare (not designated): PlattTrudgian.v1 verifies the Riemann hypothesis up to 3e12 with no imported premises, which implies 3.06e10 directly by antitonicity of RiemannHypothesisUpTo without routing through Platt2017.v1's Trudgian2011.v1 import. Kept spare to preserve this node's historical provenance and downstream leaf sets.
+
 ## Limitations
 
 Recorded by the node itself, not derived.
 
 - The node states only the consequence that no zero below the height lies off the critical line. The computation's real output is a list of isolated zeros; a consumer needing those -- Buthe's algorithm does -- needs more than the node says.
 - The node states 3.06e10 where the paper states 3.0610046e10, because 3.06e10 is what MT selects and this node exists to serve MT. Platt2017.v1 states the sharper height, and the bridge between them makes the implication explicit.
+- This is the computation Platt2017.v1 reports, so the same caveat applies: its Lemma A.10 used Platt-Trudgian's 0.732, which rests on Cheng and Graham's erroneous Lemma 3 and is covered by HiaryPatelYang.v1's 0.618. The version of that lemma in this paper's arXiv source cites Cheng and Graham's 3 t^(1/6) log t directly (arXiv:1203.5712, Lemma f_bound), which 0.618 also covers.
 - Imports are undetermined: what a zero-verification rests on -- the rigorous interval arithmetic and the zeta evaluation method -- has not been traced.
 - No novelty is claimed.
 

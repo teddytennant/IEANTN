@@ -168,15 +168,13 @@ conclusions:
   imports:
   - node: FKBJ.v1
     conclusion: rh_up_to
-  - node: Buthe.v1
+  - node: Buthe.v4
     conclusion: theorem_2_theta
   - node: ButheNumerics.v1
-    conclusion: lemma_3_constant_nonpos
-  - node: ButheNumerics.v1
     conclusion: li_minus_pi_below_1e7
-  - node: Buthe.v2
+  - node: Buthe.v3
     conclusion: lemma_3_bounds
-  imports_status: identified
+  imports_status: traced
   justifications:
   - id: buthe-paper
     kind: literature
@@ -200,15 +198,32 @@ conclusions:
 
       DERIVATION, read from the paper's own proof. This equation is NOT computed: "Choosing a = 1,500
       in Lemma 3 and using (1.6) gives (1.9) for 10^7 <= x <= 10^19 and the remaining values have again
-      been checked directly." Its inputs are therefore (1.6), which supplies C = 1.95; the paper's
-      Lemma 3, which is analysis and has no node yet; ButheNumerics.v1.lemma_3_constant_nonpos, the sign
-      of the additive constant A that Lemma 3 carries and (1.9) as printed does not; and
+      been checked directly." The paper's inputs are therefore (1.6), which supplies C = 1.95; its
+      Lemma 3, recorded as printed in Buthe.v2.lemma_3_bounds; ButheNumerics.v1.lemma_3_constant_nonpos,
+      which disposes of the additive constant A under the printed sign; and
       ButheNumerics.v1.li_minus_pi_below_1e7, the range the paper checks directly. The arithmetic
-      corroborates the reading: Lemma 3 bounds (li x - pi x)/(sqrt x / log x) by
+      corroborates the reading: Lemma 3 as printed bounds (li x - pi x)/(sqrt x / log x) by
       (x - theta x)/sqrt x + (2C/log x)(1 + 5/log x) + A log x / sqrt x, and with C = 1.95 the middle
-      term is 3.9/log x + 19.5/(log x)^2 exactly, since 3.9 = 2C and 19.5 = 10C. Now `identified`: Lemma 3 is
-      Buthe.v2.lemma_3_bounds, so every input to this equation is a node and the arrows tell the whole
-      story. What remains is to PROVE it -- this conclusion is asserted, but it no longer has to be.
+      term is 3.9/log x + 19.5/(log x)^2 exactly, since 3.9 = 2C and 19.5 = 10C.
+
+      REROUTED off two refuted inputs. (1.6) as printed is Buthe.v1.theorem_2_theta, refuted in #283;
+      the import is now Buthe.v4.theorem_2_theta, x - theta(x) <= 1.94 sqrt x for 1427 < x <= 10^19,
+      which covers [1500, 10^19]. Lemma 3 as printed is Buthe.v2.lemma_3_bounds, refuted in #268; the
+      import is now Buthe.v3.lemma_3_bounds, with the - A log x / sqrt x that (6.17) gives. With
+      C = 1.94 the bound is 1.94 + 3.88/log x + 19.4/(log x)^2 + |A(1500)| log x / sqrt x. That leaves
+      0.01 + 0.02/log x + 0.1/(log x)^2 of room below (1.9), and A(1500) = -3.635606 fits in it from
+      about x = 2.9573 * 10^7. ButheNumerics.v1.lemma_3_constant_nonpos, A(1500) <= 0, points the
+      wrong way once the sign is corrected and is no longer imported. Two inputs are not nodes yet, so
+      this conclusion is `traced`: a lower bound on A(1500), and a direct check of (1.9) from 10^7,
+      where ButheNumerics.v1.li_minus_pi_below_1e7 stops, up to the crossover that bound gives. With
+      A(1500) >= -3.64 the crossover is about 2.966 * 10^7, so the check is on (10^7, 2.966 * 10^7].
+      The lower hypothesis c of Lemma 3 needs no edge: the upper conjunct does not involve it, and
+      Mathlib's theta x <= log 4 * x supplies one.
+
+      Buthe.v3 rather than Buthe.v5, though Buthe.v5 is proved and Buthe.v3 is not. Buthe.v5's
+      1 + 8/log x makes the middle term 3.88/log x + 31.04/(log x)^2, and with C = 1.94 that route
+      reaches (1.9) as printed only from about x = 2.144 * 10^14. So this conclusion now rests on an
+      open lemma instead of a false one; the paper's route to Buthe.v3 fails at (6.14), see its note.
   designated: buthe-paper
 - id: theorem_2_li_gt_pi
   declaration: Buthe.v1.theorem_2_li_gt_pi
@@ -249,15 +264,45 @@ conclusions:
       and Schoenfeld, Approximate formulas for some functions of prime numbers, Illinois J. Math. 6
       (1962), 64-94 -- which is NOT the Rosser-Schoenfeld paper this network holds: RosserSchoenfeld.v1
       is Sharper bounds for the Chebyshev functions, Math. Comp. 29 (1975). Two different papers by the
-      same pair, which is the same trap BKLNW's two Buthe references set in the other direction. The 1962 paper still has no node.
-      But it turns out not to be needed as an edge: Lemma 3's own "Furthermore" clause,
-      Buthe.v2.lemma_3_positivity, has exactly the shape (1.7) => (1.10) requires, and Buthe proves it
-      by taking a = 10 in (6.17). The inequality that step needs is ButheNumerics.v3.neg_lemma_3_constant_gt_at_10,
-      0.1 < li(10) - pi(10) - (10 - theta(10))/log 10; the version the paper prints,
-      ButheNumerics.v1.lemma_3_constant_gt_at_10, has the constant's sign flipped and is refuted (#260). So the inputs are all
-      nodes and this is `identified`. Whether the Rosser-Schoenfeld citation is an alternative route or
-      a step inside that clause has not been determined here, and is worth settling.
-  designated: buthe-paper
+      same pair, which is the same trap BKLNW's two Buthe references set in the other direction. The
+      1962 paper still has no node.
+
+      WHICH THEOREM OF IT, checked against the paper itself (#322). The proof of Corollary 5.3 in
+      Buthe's dissertation (p. 81) cites (5.6) on p. 78. Corollary 5.1 gives theta(x) < x from 10^8
+      through 10^19, and (5.6) supplies 0 < x <= 10^8, which together complete the hypothesis of the
+      positivity implication in Lemma 5.3. Buthe labels (5.6) [RS62, Theorem 19] -- but its constant
+      2.05282, its range and its upper bound theta(x) < x are Rosser and Schoenfeld (1962), p. 72,
+      Theorem 18, equation (4.5). Theorem 19 there is a lower bound on theta(x) over two intervals and
+      cannot serve. So the label is off by one theorem; the statement being used is (4.5). See Buthe's
+      dissertation at https://hdl.handle.net/20.500.11811/6448.
+
+      AND WHY IT IS NOT AN EDGE. In arXiv:1511.02032v2, (1.7) gives x - theta(x) > 0.05 sqrt(x) on
+      [1, 10^19], including the range below 10^7 checked directly on p. 15; applying the positivity
+      clause of Lemma 3 at T = 10^19 then gives (1.10) on [2, 10^19]. The citation to [14, Theorem 19]
+      on p. 17 is therefore redundant in this deduction, and RS1962 needs no node for this
+      conclusion's sake. The inequality that step does need is
+      ButheNumerics.v3.neg_lemma_3_constant_gt_at_10, 0.1 < li(10) - pi(10) - (10 - theta(10))/log 10;
+      the version the paper prints, ButheNumerics.v1.lemma_3_constant_gt_at_10, has the constant's sign
+      flipped and is refuted (#260). The Lean form of the route is the from-theta-lower-and-lemma-3
+      justification below.
+
+      SO `imports_status` HERE IS `identified`, not the `traced` the shared paragraph above argues
+      for: every input of *this* conclusion is a node. That paragraph is inherited from the Theorem 2
+      conclusions that rest directly on the zero tables, where a table is not a proposition and
+      `traced` is the honest value; the route to (1.10) does not touch them.
+  - id: from-theta-lower-and-lemma-3
+    kind: bridged
+    from:
+    - Buthe.v1.theorem_2_theta_lower
+    - Buthe.v2.lemma_3_positivity
+    bridge: IEANTN/Bridges/Buthe/Theorem2LiGtPi.lean
+    note: >-
+      Direct Lean bridge from Büthe's (1.7) (Buthe.v1.theorem_2_theta_lower) and the positivity
+      clause of Lemma 3 (Buthe.v2.lemma_3_positivity) at T = 10^19. Designated now that
+      Buthe.v2.lemma_3_positivity bridges from the verified Buthe.v6.lemma_3_positivity: the
+      paper citation was the only leaf this conclusion added beyond (1.7) and FKBJ.v1, so the
+      bridge removes it and adds nothing.
+  designated: from-theta-lower-and-lemma-3
 - id: table_1_interval_bounds
   declaration: Buthe.v1.table_1_interval_bounds
   challenge: Buthe.v1.challenge_table_1_interval_bounds
@@ -296,6 +341,15 @@ conclusions:
       row (x, M-, M+) bounds (li(t) - pi*(t)) * log(t) / sqrt(t) on [x, 2x]. The paper reads
       Theorem 2 equation (1.8) for x >= 10^7 from these bounds together with its Lemma 2; no
       external node is an input.
+      The paper gets Table 2 from Lemma 2 at a = 100, with (6.2) and Table 1 bounding
+      (t - psi(t)) / sqrt t. Lemma 2 bounds its integral with (6.14), which is false as printed (see
+      Buthe.v3): at a = 100, x = 10^10 the integral is 471.05 and the bound 459.14. With (6.14) and one
+      pair of constants per row, the calculation gives all 62 printed entries, 8 of them 0.01 wider.
+      With the true integral, Ei(u/2)/2 - e^(u/2)/u from u = log a to u = log x, it gives 0.76076 for
+      M+ at 16 * 10^10, above the printed 0.76. Using (6.2) on [100, 5 * 10^10] and then each Table 1
+      row on its own [x, 2x] gives 0.75710, and all 62 entries hold, the tightest by 0.0029. So Table 2
+      still follows from (6.2) and Table 1. The A term is -A log t / sqrt t with A(100) = -0.29976.
+      Checked on all of [x, 2x] by branch and bound in mpmath at 30 digits, not interval arithmetic.
   designated: buthe-paper
 sources:
 - title: An analytic method for bounding psi(x)
@@ -318,6 +372,19 @@ automation:
     role: >-
       Transcribed four parts of Theorem 2 from the preprint into the network's vocabulary and wrote this
       metadata, under the direction of the maintainer. No proof is claimed.
+  - method: agent
+    models:
+    - Claude Opus 5.5 (Anthropic)
+    framework: Wizard
+    role: >-
+      Rerouted theorem_2_li_minus_pi onto Buthe.v4 and Buthe.v3 and computed the crossovers recorded in
+      its note. No proof is claimed.
+  - method: agent
+    models: ["Claude Opus 5.5 (Anthropic)"]
+    framework: "Claude Code"
+    role: >-
+      Designated the existing Theorem2LiGtPi bridge for theorem_2_li_gt_pi once
+      Buthe.v2.lemma_3_positivity was bridged from a verified node.
 review:
   status: self-assessed
   reviewers:

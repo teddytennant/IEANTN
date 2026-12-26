@@ -425,6 +425,64 @@ class TestGraphChecks(FixtureRepo):
         self.write_node("A.v2", bridged("A.v1.main"))
         self.assertTrue(ieantn.check_graph())
 
+    def test_designating_a_bridge_back_to_a_conditional_proof_closes_a_cycle(self) -> None:
+        """Comparator checked B implies A, not A. A bridge proving B from A can be kept
+        as a spare, but designating it would leave neither conclusion grounded.
+        """
+        self.write_bridge(
+            "import IEANTN.Nodes.A.v1.Conclusions\nimport IEANTN.Nodes.B.v1.Conclusions\n"
+            "theorem from_a (h : A.v1.main) : B.v1.main := h\n")
+        body = bridged("A.v1.main").replace(
+            "  designated: bridge",
+            "    - id: paper\n      kind: literature\n      note: Independent proof.\n"
+            "  designated: paper")
+        a = self.write_node("A.v1", importing("B.v1").replace("none-yet", "lean-comparator"))
+        b = self.write_node("B.v1", body)
+        statement = {"A.v1.main": "a", "B.v1.main": "b"}
+        for directory, key in ((a, "A.v1.main"), (b, "B.v1.main")):
+            (directory / "fingerprints.json").write_text(
+                json.dumps({key: statement[key]}), encoding="utf-8")
+        ieantn.RECEIPTS.mkdir()
+        ieantn.receipt_path("A.v1.main").write_text(json.dumps({
+            "conclusion": "A.v1.main", "statement": statement,
+            "environment": ieantn.current_environment(),
+        }), encoding="utf-8")
+        conclusion = ieantn.index_conclusions(ieantn.load_nodes())["A.v1.main"][1]
+        self.assertEqual(ieantn.receipt_state("A.v1.main", conclusion)[0], "green")
+        self.assertTrue(ieantn.check_graph())
+
+        self.write_node("B.v1", body.replace("designated: paper", "designated: bridge"))
+        # Before check-graph runs, each view must retain B as a premise, even
+        # when the back edge lands on A (the verified *implication*).
+        index = ieantn.index_conclusions(ieantn.load_nodes())
+        graph = ieantn.state_at(None)["conclusions"]
+        for start in ("A.v1.main", "B.v1.main"):
+            self.assertEqual(ieantn.graph_leaves(graph, start), ["B.v1.main"])
+            self.assertEqual(ieantn.unjustified_leaves(index, start), ["B.v1.main"])
+        printed = io.StringIO()
+        with contextlib.redirect_stdout(printed):
+            self.assertTrue(ieantn.report())
+        self.assertNotIn("fully verified in Lean", printed.getvalue())
+
+        printed = io.StringIO()
+        with contextlib.redirect_stdout(printed):
+            self.assertFalse(ieantn.check_graph())
+        self.assertIn("combined import and designated-bridge cycle: A.v1.main -> B.v1.main "
+                      "-> A.v1.main", printed.getvalue())
+
+    def test_pure_cycles_are_reported_once_each_by_kind(self) -> None:
+        self.write_bridge()
+        self.write_node("A.v1", importing("B.v1"))
+        self.write_node("B.v1", importing("A.v1"))
+        self.write_node("C.v1", bridged("C.v2.main"))
+        self.write_node("C.v2", bridged("C.v1.main"))
+        printed = io.StringIO()
+        with contextlib.redirect_stdout(printed):
+            self.assertFalse(ieantn.check_graph())
+        self.assertIn("import cycle:", printed.getvalue())
+        self.assertIn("justification-transport cycle:", printed.getvalue())
+        self.assertEqual(printed.getvalue().count(" cycle:"), 2)
+
     def test_missing_bridge_file_fails(self) -> None:
         self.write_node("A.v1", LITERATURE)
         self.write_node("A.v2", bridged("A.v1.main"))
@@ -2968,6 +3026,63 @@ class TestHashPayloadCoverage(FixtureRepo):
         self.assertEqual(len(result["A.v1.main"]), 64)
 
 
+class TestFingerprintSourceChanges(FixtureRepo):
+    def test_changed_inputs_do_not_publish(self) -> None:
+        directory = self.write_node("A.v1", LITERATURE)
+        output = directory / "fingerprints.json"
+        output.write_text('{"A.v1.main": "old"}\n', encoding="utf-8")
+        legacy = self.root / "fingerprints.json"
+        legacy.write_text("{}", encoding="utf-8")
+        source = directory / "Conclusions.lean"
+        metadata = directory / "formalization.yaml"
+        vocabulary = self.root / "IEANTN" / "Vocabulary" / "Extra.lean"
+
+        def run_change(change):
+            def run(args, **kwargs):
+                change()
+                return ieantn.subprocess.CompletedProcess(args, 0, '{"A.v1.main": "True"}', "")
+            with unittest.mock.patch.object(ieantn.subprocess, "run", side_effect=run):
+                with contextlib.redirect_stdout(io.StringIO()) as log:
+                    self.assertFalse(ieantn.fingerprint(False))
+            self.assertIn("the tree changed while fingerprinting; rerun", log.getvalue())
+            self.assertEqual(output.read_text(encoding="utf-8"), '{"A.v1.main": "old"}\n')
+            self.assertEqual(legacy.read_text(encoding="utf-8"), "{}")
+
+        run_change(lambda: source.write_text("-- changed\n", encoding="utf-8"))
+        run_change(lambda: vocabulary.write_text("-- added\n", encoding="utf-8"))
+        run_change(vocabulary.unlink)
+        run_change(lambda: metadata.write_text(
+            metadata.read_text(encoding="utf-8") + "# changed\n", encoding="utf-8"))
+        # An editor may leave invalid YAML while Lean is running. The stale-input diagnostic
+        # must come before the publication path tries to parse that YAML again.
+        run_change(lambda: metadata.write_text("node: [\n", encoding="utf-8"))
+
+    def test_unrelated_changes_do_not_prevent_publication(self) -> None:
+        directory = self.write_node("A.v1", LITERATURE)
+
+        def run(args, **kwargs):
+            (self.root / ".lake").mkdir(exist_ok=True)
+            (self.root / ".lake" / "cache").write_text("cache", encoding="utf-8")
+            (self.root / "README.md").write_text("edited", encoding="utf-8")
+            return ieantn.subprocess.CompletedProcess(args, 0, '{"A.v1.main": "True"}', "")
+
+        with unittest.mock.patch.object(ieantn.subprocess, "run", side_effect=run):
+            self.assertTrue(ieantn.fingerprint(False))
+            path = directory / "fingerprints.json"
+            original = path.read_bytes()
+            self.assertEqual(json.loads(original), {
+                "A.v1.main": ieantn.hashlib.sha256(b"True").hexdigest()})
+            # The output itself is not stamped, and unchanged fingerprints are not rewritten.
+            with contextlib.redirect_stdout(io.StringIO()) as log:
+                self.assertTrue(ieantn.fingerprint(False))
+            self.assertIn("wrote 0 of 1 node fingerprint files", log.getvalue())
+            self.assertEqual(path.read_bytes(), original)
+            # Check-only does not acquire a new source-observation requirement.
+            with unittest.mock.patch.object(ieantn, "fingerprint_source_stamp",
+                                            side_effect=AssertionError("unexpected stamp")):
+                self.assertTrue(ieantn.fingerprint(True))
+
+
 class TestFingerprintSharding(FixtureRepo):
     """Fingerprints live one file per node, beside the yaml they describe.
 
@@ -3236,3 +3351,15 @@ class TestRefutedConclusions(FixtureRepo):
         conclusion = ieantn.conclusions_of(ieantn.load_nodes()["A.v1"])[0]
         self.assertEqual(ieantn.designated_kind(conclusion), "literature")
         self.assertEqual(ieantn.display_kind("A.v1.main", conclusion), ieantn.REFUTED_KIND)
+
+    def test_a_consumer_of_a_refuted_conclusion_is_queued_for_rerouting(self) -> None:
+        """With the forwarding address, so the queue says where to send it."""
+        self.write_node("Upstream.v1", refuted_with(
+            "issue: 260\ncounterexample: it evaluates to -0.1449\ncorrected: B.v1.main"))
+        self.write_node("B.v1", LITERATURE)
+        self.write_node("A.v1", IMPORTING)
+        printed = io.StringIO()
+        with contextlib.redirect_stdout(printed):
+            ieantn.housekeeping()
+        self.assertIn("reroute   A.v1.main  off refuted Upstream.v1.main -> B.v1.main  [#260]",
+                      printed.getvalue())

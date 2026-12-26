@@ -40,11 +40,17 @@ def rh_up_to : Prop :=
 | Evidence | cited (`literature`) |
 | Sources traced | traced |
 | Assumes | nothing recorded |
-| Assumed by | [`DudekPlattNumerics.v2.pi_lower_pnt`](DudekPlattNumerics-v2.md#pi_lower_pnt), [`DudekPlattNumerics.v2.pi_upper_pnt`](DudekPlattNumerics-v2.md#pi_upper_pnt), [`FKS.v1.psi_bound_all_x`](FKS-v1.md#psi_bound_all_x), [`FKS.v1.psi_classical_bound`](FKS-v1.md#psi_classical_bound), [`FKS.v2.psi_bound_all_x`](FKS-v2.md#psi_bound_all_x), [`FKS.v2.psi_classical_bound`](FKS-v2.md#psi_classical_bound), [`FKSNumerics.v1.psi_classical_above_e200000`](FKSNumerics-v1.md#psi_classical_above_e200000), [`MT.v1.zero_free_region_sharpened`](MT-v1.md#zero_free_region_sharpened), [`PlattTrudgian2021.v1.theorem_1_classical`](PlattTrudgian2021-v1.md#theorem_1_classical), [`PlattTrudgian2021.v1.theorem_1_numerical`](PlattTrudgian2021-v1.md#theorem_1_numerical) |
+| Assumed by | [`FKS.v1.psi_bound_all_x`](FKS-v1.md#psi_bound_all_x), [`FKS.v1.psi_classical_bound`](FKS-v1.md#psi_classical_bound), [`FKS.v2.psi_bound_all_x`](FKS-v2.md#psi_bound_all_x), [`FKS.v2.psi_classical_bound`](FKS-v2.md#psi_classical_bound), [`FKSNumerics.v1.psi_classical_above_e200000`](FKSNumerics-v1.md#psi_classical_above_e200000), [`KadiriLumley60.v1.prime_in_interval_above_exp_60`](KadiriLumley60-v1.md#prime_in_interval_above_exp_60), [`MT.v1.zero_free_region_sharpened`](MT-v1.md#zero_free_region_sharpened), [`MT.v3.corollary_1`](MT-v3.md#corollary_1), [`PlattTrudgian2021.v1.theorem_1_classical`](PlattTrudgian2021-v1.md#theorem_1_classical), [`PlattTrudgian2021.v1.theorem_1_numerical`](PlattTrudgian2021-v1.md#theorem_1_numerical) |
 
 **Justification `platttrudgian-paper`** — **designated** — literature, the paper's main result
 
 > Asserted on the authority of the paper. This is a very large finite computation and the node is kind: computation accordingly -- it will not carry a Lean solution in any foreseeable sense, and what a formalization offers here is a statement of record with an honest citation rather than a proof. The paper's own framing is that the first 10^13 zeros lie on the critical line; the round 3 x 10^12 recorded here is the height downstream papers quote. Minor: the paper states 'all zeroes beta + i gamma with 0 < gamma <= 3e12 have beta = 1/2', so its range is open at zero, while RiemannHypothesisUpTo quantifies over Im s in [0, T]. Including gamma = 0 is harmless -- zeta has no real zero in (0,1) -- but that is a classical fact and not something this paper proves, so the conclusion is very slightly stronger than its source. Formalizable surface, assessed 2026-08-26. A verification of this kind is not one opaque computation: most of the paper is analysis that could be formalized, and the computational core is small. Recording where the line falls is what lets a reader size the hole rather than guess at it, and is the prerequisite for ever splitting the node into a formal harness, a computational core, and a bridge from the two to the conclusion. Here there is nothing to extract, and that is the finding. The paper is short and its section 'Theory and computation' contains no theorem at all -- it is an account of engineering (Arb in place of MPFI, sampling rates, core hours) resting on one sentence: 'We used the algorithm described in [Platt]', which is Platt2017.v1. So this node is genuinely primitive: its only input is another paper's algorithm, which the network cannot express, and there is no analytic component of its own to split off. It is `traced` rather than `identified` for that reason -- the input is known and is not drawable -- and unlike the others it will stay that way. Note also that the paper's Theorem 1 states the sharper height 3,000,175,332,800 -- 'the lowest 12,363,153,437,138 non-trivial zeroes have Re rho = 1/2'. This node states 3e12, which is implied and is the figure the downstream literature quotes.
+
+**Justification `bridge-from-exact`** — bridged
+  
+  Bridged from PlattTrudgian.v1.rh_up_to_exact via `IEANTN/Bridges/Platt/PlattTrudgianExactToRounded.lean`.
+
+> Core-compiled bridge showing PlattTrudgian.v1.rh_up_to_exact (3 000 175 332 800) implies the rounded height 3 x 10^12 via riemannHypothesisUpTo_mono. Spare rather than designated, preserving the direct citation to the paper's abstract and keeping downstream leaf sets unchanged.
 
 ### `rh_up_to_exact`
 
@@ -71,7 +77,7 @@ def rh_up_to_exact : Prop :=
 | Evidence | cited (`literature`) |
 | Sources traced | traced |
 | Assumes | nothing recorded |
-| Assumed by | [`CH2.v1.corollary_1_3_lambda_sum`](CH2-v1.md#corollary_1_3_lambda_sum), [`CH2.v1.corollary_1_3_psi`](CH2-v1.md#corollary_1_3_psi) |
+| Assumed by | [`CH2.v1.corollary_1_3_lambda_sum`](CH2-v1.md#corollary_1_3_lambda_sum), [`CH2.v1.corollary_1_3_psi`](CH2-v1.md#corollary_1_3_psi), [`JohnstonYang.v1.corollary_1_2`](JohnstonYang-v1.md#corollary_1_2), [`JohnstonYang.v1.corollary_1_3`](JohnstonYang-v1.md#corollary_1_3), [`JohnstonYang.v1.theorem_1_1`](JohnstonYang-v1.md#theorem_1_1), [`JohnstonYang.v1.theorem_1_1_table_classical`](JohnstonYang-v1.md#theorem_1_1_table_classical), [`JohnstonYang.v1.theorem_1_1_table_numerical`](JohnstonYang-v1.md#theorem_1_1_table_numerical), [`JohnstonYang.v1.theorem_1_4_pi`](JohnstonYang-v1.md#theorem_1_4_pi), [`JohnstonYang.v1.theorem_1_4_psi`](JohnstonYang-v1.md#theorem_1_4_psi), [`JohnstonYang.v1.theorem_1_4_theta`](JohnstonYang-v1.md#theorem_1_4_theta), [`KadiriLumley.v2.prime_in_interval_above_exp_59`](KadiriLumley-v2.md#prime_in_interval_above_exp_59) |
 
 **Justification `platttrudgian-theorem-1`** — **designated** — literature, Theorem 1
 
@@ -82,6 +88,7 @@ def rh_up_to_exact : Prop :=
 Recorded by the node itself, not derived.
 
 - Rests entirely on the cited computation. Nothing downstream of it is unconditional in any stronger sense than that computation is correct.
+- The computation uses the algorithm of Platt2017.v1 ('We used the algorithm described in [Platt]'), including its Lemma A.10, whose explicit bound on zeta on the critical line was the authors' own 0.732. That bound rests on Cheng and Graham's erroneous Lemma 3; HiaryPatelYang.v1's 0.618 covers it. See the note on Platt2017.v1.
 - The height is recorded as the round 3 x 10^12 that downstream papers quote. A node needing the sharper height implied by the first 10^13 zeros should state it separately.
 - No novelty is claimed.
 

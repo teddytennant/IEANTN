@@ -63,6 +63,15 @@ conclusions:
       that way. Note also that the paper's Theorem 1 states the sharper height 3,000,175,332,800 -- 'the
       lowest 12,363,153,437,138 non-trivial zeroes have Re rho = 1/2'. This node states 3e12, which is
       implied and is the figure the downstream literature quotes.
+  - id: bridge-from-exact
+    kind: bridged
+    from: PlattTrudgian.v1.rh_up_to_exact
+    bridge: IEANTN/Bridges/Platt/PlattTrudgianExactToRounded.lean
+    note: >-
+      Core-compiled bridge showing PlattTrudgian.v1.rh_up_to_exact (3 000 175 332 800) implies the
+      rounded height 3 x 10^12 via riemannHypothesisUpTo_mono. Spare rather than designated,
+      preserving the direct citation to the paper's abstract and keeping downstream leaf sets
+      unchanged.
   designated: platttrudgian-paper
   imports_status: traced
 - id: rh_up_to_exact
@@ -128,6 +137,11 @@ limitations:
 - >-
   Rests entirely on the cited computation. Nothing downstream of it is unconditional in any stronger sense
   than that computation is correct.
+- >-
+  The computation uses the algorithm of Platt2017.v1 ('We used the algorithm described in [Platt]'),
+  including its Lemma A.10, whose explicit bound on zeta on the critical line was the authors' own 0.732.
+  That bound rests on Cheng and Graham's erroneous Lemma 3; HiaryPatelYang.v1's 0.618 covers it. See the
+  note on Platt2017.v1.
 - >-
   The height is recorded as the round 3 x 10^12 that downstream papers quote. A node needing the sharper
   height implied by the first 10^13 zeros should state it separately.
