@@ -47,12 +47,15 @@ import IEANTN.Bridges.Platt.P2017ToWedeniwski
 import IEANTN.Bridges.Platt.PlattTrudgianExactToRounded
 import IEANTN.Bridges.Platt.PlattTrudgianToHistoric
 import IEANTN.Bridges.Platt.PlattTrudgianToLower
+import IEANTN.Bridges.PlattTrudgian2015.FromHiaryPatelYang
 import IEANTN.Bridges.PlattTrudgian2021.FromFKS
 import IEANTN.Bridges.Ramare1995.V2ToV1
 import IEANTN.Bridges.RamareSaouter2003.V2ToV1
 import IEANTN.Bridges.RosserSchoenfeld.FromSchoenfeld1976
 import IEANTN.Bridges.RosserSchoenfeld.ToClassical
+import IEANTN.Bridges.RosserSchoenfeld.V3ToV1
 import IEANTN.Bridges.Saouter1998.V2ToV1
+import IEANTN.Bridges.Schoenfeld1976.VerifiedToV1
 import IEANTN.Bridges.ZeroCount.V2ToV1
 import IEANTN.Bridges.ZeroFree.ClassicalMono
 import IEANTN.Bridges.ZetaZeroLocations.ToLowZeroes

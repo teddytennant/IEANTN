@@ -13,6 +13,7 @@ import IEANTN.Nodes.BKLNWNumerics.v1.Challenge
 import IEANTN.Nodes.BKLNWTable8LastRow.v1.Challenge
 import IEANTN.Nodes.BKLNWTable8LastRow.v1.Examples
 import IEANTN.Nodes.Brown1967.v1.Challenge
+import IEANTN.Nodes.Brown1967.v1.Examples
 import IEANTN.Nodes.Buthe.v1.Tables
 import IEANTN.Nodes.Buthe.v1.Challenge
 import IEANTN.Nodes.Buthe.v2.Challenge
@@ -68,6 +69,7 @@ import IEANTN.Nodes.Dusart2018.v1.Examples
 import IEANTN.Nodes.Dusart2018Prop54.v1.Challenge
 import IEANTN.Nodes.Dusart2018Prop54.v1.Examples
 import IEANTN.Nodes.Erdos392.v1.Challenge
+import IEANTN.Nodes.Erdos392.v1.Examples
 import IEANTN.Nodes.FKBJ.v1.Challenge
 import IEANTN.Nodes.FKS.v1.Challenge
 import IEANTN.Nodes.FKS.v2.Challenge
@@ -95,6 +97,7 @@ import IEANTN.Nodes.Goldbach.v1.Challenge
 import IEANTN.Nodes.Goldbach.v1.Examples
 import IEANTN.Nodes.Goldbach.v2.Challenge
 import IEANTN.Nodes.GuthMaynard2024.v1.Challenge
+import IEANTN.Nodes.GuthMaynard2024.v1.Examples
 import IEANTN.Nodes.HelfgottMajorArcs.v1.Challenge
 import IEANTN.Nodes.HelfgottMajorArcs.v2.Challenge
 import IEANTN.Nodes.HelfgottPlatt2013.v1.Challenge
@@ -104,8 +107,12 @@ import IEANTN.Nodes.HelfgottTernary.v1.Challenge
 import IEANTN.Nodes.Hiary2016.v1.Challenge
 import IEANTN.Nodes.HiaryPatelYang.v1.Challenge
 import IEANTN.Nodes.Ingham1940.v1.Challenge
+import IEANTN.Nodes.Ingham1940.v1.Examples
+import IEANTN.Nodes.Johnston.v1.Tables
+import IEANTN.Nodes.Johnston.v1.Challenge
 import IEANTN.Nodes.JohnstonYang.v1.Tables
 import IEANTN.Nodes.JohnstonYang.v1.Challenge
+import IEANTN.Nodes.JohnstonYang.v2.Challenge
 import IEANTN.Nodes.KLN.v1.Challenge
 import IEANTN.Nodes.Kadiri2005.v1.Challenge
 import IEANTN.Nodes.KadiriLumley.v1.Challenge
@@ -116,8 +123,10 @@ import IEANTN.Nodes.KadiriLumley60.v2.Challenge
 import IEANTN.Nodes.Lcm.v1.Challenge
 import IEANTN.Nodes.Lcm.v1.Examples
 import IEANTN.Nodes.Lcm.v2.Challenge
+import IEANTN.Nodes.Lcm.v2.Examples
 import IEANTN.Nodes.LeanCertTheta.v1.Challenge
 import IEANTN.Nodes.LowZeroes.v1.Challenge
+import IEANTN.Nodes.LowZeroes.v1.Examples
 import IEANTN.Nodes.MT.v1.Challenge
 import IEANTN.Nodes.MT.v2.Challenge
 import IEANTN.Nodes.MT.v3.Challenge
@@ -128,13 +137,18 @@ import IEANTN.Nodes.OliveiraESilva2014.v1.Tables
 import IEANTN.Nodes.OliveiraESilva2014.v1.Challenge
 import IEANTN.Nodes.OliveiraESilva2014.v1.Examples
 import IEANTN.Nodes.Patel2020.v1.Challenge
+import IEANTN.Nodes.Patel2020.v1.Examples
 import IEANTN.Nodes.Platt2015.v1.Challenge
 import IEANTN.Nodes.Platt2015.v1.Examples
 import IEANTN.Nodes.Platt2016.v1.Challenge
+import IEANTN.Nodes.Platt2016.v1.Examples
 import IEANTN.Nodes.Platt2017.v1.Challenge
 import IEANTN.Nodes.PlattTrudgian.v1.Challenge
+import IEANTN.Nodes.PlattTrudgian.v1.Examples
+import IEANTN.Nodes.PlattTrudgian2015.v1.Challenge
 import IEANTN.Nodes.PlattTrudgian2021.v1.Tables
 import IEANTN.Nodes.PlattTrudgian2021.v1.Challenge
+import IEANTN.Nodes.PlattTrudgian2021.v1.Examples
 import IEANTN.Nodes.PlattZeroSum.v1.Challenge
 import IEANTN.Nodes.PrimeInterval.v1.Challenge
 import IEANTN.Nodes.PrimeInterval.v1.Examples
@@ -149,6 +163,7 @@ import IEANTN.Nodes.Richstein2001.v1.Challenge
 import IEANTN.Nodes.Richstein2001.v1.Examples
 import IEANTN.Nodes.Rosser1941.v1.Challenge
 import IEANTN.Nodes.RosserSchoenfeld.v1.Challenge
+import IEANTN.Nodes.RosserSchoenfeld.v1.Examples
 import IEANTN.Nodes.RosserSchoenfeld.v2.Challenge
 import IEANTN.Nodes.RosserSchoenfeld.v3.Challenge
 import IEANTN.Nodes.RosserSchoenfeld1962.v1.Challenge
@@ -181,10 +196,12 @@ import IEANTN.Nodes.Saouter1998.v1.Examples
 import IEANTN.Nodes.Saouter1998.v2.Challenge
 import IEANTN.Nodes.Saouter1998.v2.Examples
 import IEANTN.Nodes.Schoenfeld1976.v1.Challenge
+import IEANTN.Nodes.Schoenfeld1976.v1.Examples
 import IEANTN.Nodes.Schoenfeld1976.v2.Challenge
 import IEANTN.Nodes.Schoenfeld1976.v2.Examples
 import IEANTN.Nodes.Schoenfeld1976Numerics.v1.Challenge
 import IEANTN.Nodes.Schoenfeld1976PsiLog.v1.Challenge
+import IEANTN.Nodes.Schoenfeld1976PsiLog.v1.Examples
 import IEANTN.Nodes.Schoenfeld1976Theorem11.v1.Challenge
 import IEANTN.Nodes.Trudgian2011.v1.Challenge
 import IEANTN.Nodes.Trudgian2016.v1.Challenge
@@ -194,8 +211,11 @@ import IEANTN.Nodes.WeilExplicitFormula.v1.Challenge
 import IEANTN.Nodes.ZeroCount.v1.Challenge
 import IEANTN.Nodes.ZeroCount.v2.Challenge
 import IEANTN.Nodes.ZeroCountOpen.v1.Challenge
+import IEANTN.Nodes.ZeroCountOpen.v1.Examples
 import IEANTN.Nodes.ZeroFreeHeight.v1.Challenge
+import IEANTN.Nodes.ZeroFreeHeight.v1.Examples
 import IEANTN.Nodes.ZetaGoodHeights.v1.Challenge
+import IEANTN.Nodes.ZetaGoodHeights.v1.Examples
 import IEANTN.Nodes.ZetaHadamard.v1.Challenge
 import IEANTN.Nodes.ZetaLogDeriv.v1.Challenge
 import IEANTN.Nodes.ZetaLogDerivLaurent.v1.Challenge
@@ -225,6 +245,7 @@ import IEANTN.Nodes.ZetaZeroLocations.v8.Challenge
 import IEANTN.Nodes.ZetaZeroLocations.v9.Tables
 import IEANTN.Nodes.ZetaZeroLocations.v9.Challenge
 import IEANTN.Nodes.ZetaZeroes.v1.Challenge
+import IEANTN.Nodes.ZetaZeroes.v1.Examples
 
 /-!
 # The node network
