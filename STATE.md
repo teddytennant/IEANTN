@@ -15,9 +15,9 @@ adds the environment detail.
 |---|---:|
 | `asserted` | 4 |
 | `bridged` | 19 |
-| `lean-comparator` | 159 |
+| `lean-comparator` | 165 |
 | `literature` | 71 |
-| `none-yet` | 29 |
+| `none-yet` | 23 |
 | `numerical` | 32 |
 
 ## Nodes
@@ -309,12 +309,12 @@ adds the environment detail.
 | `ZetaZeroLocations.v10` | awaiting-solution | `count_9000_10000` | none-yet | 0 | #214 |
 | `ZetaZeroLocations.v11` | active | `on_line_and_simple_0_10000` | lean-comparator | 10 | #214 |
 | `ZetaZeroLocations.v11` | active | `count_0_10000` | lean-comparator | 10 | #214 |
-| `ZetaZeroLocations.v2` | awaiting-solution | `located_1000_2000` | none-yet | 0 | #214 |
-| `ZetaZeroLocations.v2` | awaiting-solution | `unique_1000_2000` | none-yet | 0 | #214 |
-| `ZetaZeroLocations.v2` | awaiting-solution | `count_1000_2000` | none-yet | 0 | #214 |
-| `ZetaZeroLocations.v3` | awaiting-solution | `located_2000_3000` | none-yet | 0 | #214 |
-| `ZetaZeroLocations.v3` | awaiting-solution | `unique_2000_3000` | none-yet | 0 | #214 |
-| `ZetaZeroLocations.v3` | awaiting-solution | `count_2000_3000` | none-yet | 0 | #214 |
+| `ZetaZeroLocations.v2` | active | `located_1000_2000` | lean-comparator | 0 | #214 |
+| `ZetaZeroLocations.v2` | active | `unique_1000_2000` | lean-comparator | 0 | #214 |
+| `ZetaZeroLocations.v2` | active | `count_1000_2000` | lean-comparator | 0 | #214 |
+| `ZetaZeroLocations.v3` | active | `located_2000_3000` | lean-comparator | 0 | #214 |
+| `ZetaZeroLocations.v3` | active | `unique_2000_3000` | lean-comparator | 0 | #214 |
+| `ZetaZeroLocations.v3` | active | `count_2000_3000` | lean-comparator | 0 | #214 |
 | `ZetaZeroLocations.v4` | awaiting-solution | `located_3000_4000` | none-yet | 0 | #214 |
 | `ZetaZeroLocations.v4` | awaiting-solution | `unique_3000_4000` | none-yet | 0 | #214 |
 | `ZetaZeroLocations.v4` | awaiting-solution | `count_3000_4000` | none-yet | 0 | #214 |

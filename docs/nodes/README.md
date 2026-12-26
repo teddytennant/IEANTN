@@ -152,8 +152,8 @@ One page per node: what it claims, in Lean and in prose, and everything recorded
 | [`ZetaZeroLocations.v1`](ZetaZeroLocations-v1.md) | computation | 3 | verified |
 | [`ZetaZeroLocations.v10`](ZetaZeroLocations-v10.md) | computation | 3 | unjustified |
 | [`ZetaZeroLocations.v11`](ZetaZeroLocations-v11.md) | computation | 2 | verified |
-| [`ZetaZeroLocations.v2`](ZetaZeroLocations-v2.md) | computation | 3 | unjustified |
-| [`ZetaZeroLocations.v3`](ZetaZeroLocations-v3.md) | computation | 3 | unjustified |
+| [`ZetaZeroLocations.v2`](ZetaZeroLocations-v2.md) | computation | 3 | verified |
+| [`ZetaZeroLocations.v3`](ZetaZeroLocations-v3.md) | computation | 3 | verified |
 | [`ZetaZeroLocations.v4`](ZetaZeroLocations-v4.md) | computation | 3 | unjustified |
 | [`ZetaZeroLocations.v5`](ZetaZeroLocations-v5.md) | computation | 3 | unjustified |
 | [`ZetaZeroLocations.v6`](ZetaZeroLocations-v6.md) | computation | 3 | unjustified |
