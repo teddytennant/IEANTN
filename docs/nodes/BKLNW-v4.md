@@ -41,13 +41,13 @@ def thm_1b_table : Prop :=
 | Challenge | `BKLNW.v4.challenge_thm_1b_table` |
 | Source | [Conclusions.lean](https://github.com/teorth/IEANTN/blob/main/IEANTN/Nodes/BKLNW/v4/Conclusions.lean#L51) |
 | Evidence | asserted (`asserted`) |
-| Sources traced | undetermined |
-| Assumes | nothing recorded |
+| Sources traced | traced |
+| Assumes | [`Buthe.v1.theorem_2_theta_lower`](Buthe-v1.md#theorem_2_theta_lower), [`Buthe.v1.theorem_2_psi`](Buthe-v1.md#theorem_2_psi), [`RosserSchoenfeld1962.v1.equation_3_35`](RosserSchoenfeld1962-v1.md#equation_3_35), [`MT.v1.zero_free_region`](MT-v1.md#zero_free_region) |
 | Assumed by | nothing yet |
 
 **Justification `rounding-asserted`** — **designated** — asserted
 
-> `asserted`, not `literature`, because no source prints 3.7788e-4: the journal and arXiv v2 print 3.7787e-4 in Table 15, and arXiv v1 has no log 10^10 row. Everything else is the paper's, including how the value is chosen. M_1 in this row is Table 13's D_1(10^10, 2 * 10^10) = 3.77870e-4, and Table 15 otherwise rounds Table 13 up at five figures: D_2 = 8.75253e-3 in the same row becomes 8.7526e-3, D_3 = 2.02733e-1 becomes 2.0274e-1, and D_1 = 1.85559e-4 in the row log(5 * 10^10) becomes 1.8556e-4. Applied to the true supremum 3.7787000056e-4 that gives 3.7788e-4. What it rests on below 1.6e11: two independent sieves in #369, one in quad precision and one with a rigorous error bound on theta, checked every row with e^b < 1.6e11, all five values and both sides, at both one-sided limits of every prime in range. This row at 3.7788e-4 holds on (10^10, 1.6e11] with about 1.0e-8 to spare, the supremum still at the left limit at 11467849447. Above 1.6e11 it rests on the paper: the later intervals of Table 13 that feed this row all print D_1 below 2.5e-4, and the analytic range is untouched by the refutation. Imports `undetermined`, inherited from BKLNW.v1.thm_1b_table: the route to Table 15 runs through the paper's Theorem 1b, Theorem 2 and their zero-density and zero-free-region inputs, and nobody has traced which of those the tabulated values depend on.
+> `asserted`, not `literature`, because no source prints 3.7788e-4: the journal and arXiv v2 print 3.7787e-4 in Table 15, and arXiv v1 has no log 10^10 row. Everything else is the paper's, including how the value is chosen. M_1 in this row is Table 13's D_1(10^10, 2 * 10^10) = 3.77870e-4, and Table 15 otherwise rounds Table 13 up at five figures: D_2 = 8.75253e-3 in the same row becomes 8.7526e-3, D_3 = 2.02733e-1 becomes 2.0274e-1, and D_1 = 1.85559e-4 in the row log(5 * 10^10) becomes 1.8556e-4. Applied to the true supremum 3.7787000056e-4 that gives 3.7788e-4. What it rests on below 1.6e11: two independent sieves in #369, one in quad precision and one with a rigorous error bound on theta, checked every row with e^b < 1.6e11, all five values and both sides, at both one-sided limits of every prime in range. This row at 3.7788e-4 holds on (10^10, 1.6e11] with about 1.0e-8 to spare, the supremum still at the left limit at 11467849447. Above 1.6e11 it rests on the paper: the later intervals of Table 13 that feed this row all print D_1 below 2.5e-4, and the analytic range is untouched by the refutation. Imports: the same as BKLNW.v1.thm_1b_table, since the table is the paper's except for one value. The note there says where the paper uses each and which inputs are not edges.
 
 ## Limitations
 
@@ -60,6 +60,7 @@ Recorded by the node itself, not derived.
 ## How this node was made
 
 - **agent** (Claude Opus 5.5 (Anthropic)) — Wrote this node from the counterexample in #369 and the paper's Tables 13 and 15, read from the arXiv v1 and v2 LaTeX, and ran the core build and network checks. No proof is claimed.
+- **agent** (Claude Sonnet 5.6 (Anthropic)) — Copied the imports traced for BKLNW.v1.thm_1b_table. No statement changes.
 
 ---
 

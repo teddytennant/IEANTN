@@ -45,6 +45,12 @@ def psi_theorem_11 : Prop :=
 
 > Asserted on the authority of the paper. Schoenfeld's proof rests on Rosser-Schoenfeld (1975) (their zero-free region with R = 9.645908801 and their table of psi bounds), on the Riemann hypothesis up to the height A = 1894438.51224... of that paper (here the premise), and on his own finite computations of theta and psi. Two of these inputs are nodes: the zero-free region is RosserSchoenfeld.v1.zero_free_region, and the row b = 23 of the psi table is RosserSchoenfeld.v2.psi_error_b23. Neither is imported, deliberately: imports become hypotheses of the challenge, and the conclusion as stated does not need them (the standalone Lean proof described below assumes neither). Transcribed from the scan and rechecked on 2026-11-07. A standalone Lean 4.35 proof exists (RSBounds, Schoenfeld1976Final): it assumes only RiemannHypothesisUpTo's counterpart at the same height, but replaces the paper's finite computations by a kernel-checked walk below 1.35e6 and by the certification \|psi(x) - x\| <= (4/5) sqrt(x) for 1500 <= x <= 1e10. It is not integrated here and has no IEANTN receipt.
 
+**Justification `bridge-from-theorem11`** — bridged
+  
+  Bridged from Schoenfeld1976Theorem11.v1.psi_theorem_11 via `IEANTN/Bridges/Schoenfeld1976/VerifiedToV1.lean`.
+
+> Schoenfeld1976Theorem11.v1.psi_theorem_11 is this statement verbatim (identical fingerprint) and holds a Comparator receipt (run 50516293746) resting on Buthe.v1.theorem_2_psi, Comparator-verified Schoenfeld1976Numerics.v1.psi_error_b23, and Comparator-verified FKS.v3.psi_classical_bound, with a kernel-checked finite range [17, 35). Not designated: transitively this route rests on more unproved leaves than the single paper citation, which `diff` forbids.
+
 ### `theta_theorem_11`
 
 **Theorem 11, (7.3).** `|θ(x) − x| < x ε₀(x)` for `x ≥ 101`.
@@ -68,6 +74,12 @@ def theta_theorem_11 : Prop :=
 **Justification `schoenfeld-paper`** — **designated** — literature, Theorem 11, (7.3), printed p. 342
 
 > Asserted on the authority of the paper. Schoenfeld's proof rests on Rosser-Schoenfeld (1975) (their zero-free region with R = 9.645908801 and their table of psi bounds), on the Riemann hypothesis up to the height A = 1894438.51224... of that paper (here the premise), and on his own finite computations of theta and psi. Two of these inputs are nodes: the zero-free region is RosserSchoenfeld.v1.zero_free_region, and the row b = 23 of the psi table is RosserSchoenfeld.v2.psi_error_b23. Neither is imported, deliberately: imports become hypotheses of the challenge, and the conclusion as stated does not need them (the standalone Lean proof described below assumes neither). Transcribed from the scan and rechecked on 2026-11-07. A standalone Lean 4.35 proof exists (RSBounds, Schoenfeld1976Final): it assumes only RiemannHypothesisUpTo's counterpart at the same height, but replaces the paper's finite computations by a kernel-checked walk below 1.35e6 and by the certification \|psi(x) - x\| <= (4/5) sqrt(x) for 1500 <= x <= 1e10. It is not integrated here and has no IEANTN receipt.
+
+**Justification `bridge-from-theorem11`** — bridged
+  
+  Bridged from Schoenfeld1976Theorem11.v1.theta_theorem_11 via `IEANTN/Bridges/Schoenfeld1976/VerifiedToV1.lean`.
+
+> Schoenfeld1976Theorem11.v1.theta_theorem_11 is this statement verbatim (identical fingerprint) and holds a Comparator receipt (run 50516293746). Not designated: transitively this route rests on more unproved leaves than the single paper citation (and awaits rerouting off refuted Buthe.v1.theorem_2_theta onto Buthe.v4).
 
 ### `psi_upper_theorem_11`
 
@@ -104,6 +116,12 @@ def psi_upper_theorem_11 : Prop :=
 
 > Asserted on the authority of the paper. Schoenfeld's proof rests on Rosser-Schoenfeld (1975) (their zero-free region with R = 9.645908801 and their table of psi bounds), on the Riemann hypothesis up to the height A = 1894438.51224... of that paper (here the premise), and on his own finite computations of theta and psi. Two of these inputs are nodes: the zero-free region is RosserSchoenfeld.v1.zero_free_region, and the row b = 23 of the psi table is RosserSchoenfeld.v2.psi_error_b23. Neither is imported, deliberately: imports become hypotheses of the challenge, and the conclusion as stated does not need them (the standalone Lean proof described below assumes neither). Transcribed from the scan and rechecked on 2026-11-07. A standalone Lean 4.35 proof exists (RSBounds, Schoenfeld1976Final): it assumes only RiemannHypothesisUpTo's counterpart at the same height, but replaces the paper's finite computations by a kernel-checked walk below 1.35e6 and by the certification \|psi(x) - x\| <= (4/5) sqrt(x) for 1500 <= x <= 1e10. It is not integrated here and has no IEANTN receipt.
 
+**Justification `bridge-from-theorem11`** — bridged
+  
+  Bridged from Schoenfeld1976Theorem11.v1.psi_upper_theorem_11 via `IEANTN/Bridges/Schoenfeld1976/VerifiedToV1.lean`.
+
+> Schoenfeld1976Theorem11.v1.psi_upper_theorem_11 is this statement verbatim (identical fingerprint) and holds a Comparator receipt (run 50516293746) combining psi_theorem_11 for x >= 17, Mathlib's Chebyshev.theta_le_psi, and the kernel-checked low-range inequality 10^n * lcm(1..n) < 27^n on [1, 17) from issue #335. Not designated: transitively this route rests on more unproved leaves than the single paper citation, which `diff` forbids.
+
 ### `psi_log_5_5a`
 
 **Theorem 7*, (5.5a*).** `|ψ(x) − x| < 0.0220646 x / log x` for `x ≥ 161971`.
@@ -128,6 +146,12 @@ def psi_log_5_5a : Prop :=
 
 > Asserted on the authority of the paper. Schoenfeld's proof rests on Rosser-Schoenfeld (1975) (their zero-free region with R = 9.645908801 and their table of psi bounds), on the Riemann hypothesis up to the height A = 1894438.51224... of that paper (here the premise), and on his own finite computations of theta and psi. Two of these inputs are nodes: the zero-free region is RosserSchoenfeld.v1.zero_free_region, and the row b = 23 of the psi table is RosserSchoenfeld.v2.psi_error_b23. Neither is imported, deliberately: imports become hypotheses of the challenge, and the conclusion as stated does not need them (the standalone Lean proof described below assumes neither). Transcribed from the scan and rechecked on 2026-11-07. A standalone Lean 4.35 proof exists (RSBounds, Schoenfeld1976Final): it assumes only RiemannHypothesisUpTo's counterpart at the same height, but replaces the paper's finite computations by a kernel-checked walk below 1.35e6 and by the certification \|psi(x) - x\| <= (4/5) sqrt(x) for 1500 <= x <= 1e10. It is not integrated here and has no IEANTN receipt.
 
+**Justification `bridge-from-psilog`** — bridged
+  
+  Bridged from Schoenfeld1976PsiLog.v1.psi_log_5_5a via `IEANTN/Bridges/Schoenfeld1976/VerifiedToV1.lean`.
+
+> Schoenfeld1976PsiLog.v1.psi_log_5_5a is this statement verbatim (identical fingerprint) and holds a Comparator receipt (run 50516293746). Not designated: transitively this route rests on more unproved leaves than the single paper citation.
+
 ### `psi_log_lower_5_5b`
 
 **Theorem 7*, (5.5b*).** `−0.0220646 x / log x < ψ(x) − x` for `x ≥ 89909`.
@@ -151,6 +175,12 @@ def psi_log_lower_5_5b : Prop :=
 **Justification `schoenfeld-paper`** — **designated** — literature, Theorem 7*, (5.5b*), printed p. 357
 
 > Asserted on the authority of the paper. Schoenfeld's proof rests on Rosser-Schoenfeld (1975) (their zero-free region with R = 9.645908801 and their table of psi bounds), on the Riemann hypothesis up to the height A = 1894438.51224... of that paper (here the premise), and on his own finite computations of theta and psi. Two of these inputs are nodes: the zero-free region is RosserSchoenfeld.v1.zero_free_region, and the row b = 23 of the psi table is RosserSchoenfeld.v2.psi_error_b23. Neither is imported, deliberately: imports become hypotheses of the challenge, and the conclusion as stated does not need them (the standalone Lean proof described below assumes neither). Transcribed from the scan and rechecked on 2026-11-07. A standalone Lean 4.35 proof exists (RSBounds, Schoenfeld1976Final): it assumes only RiemannHypothesisUpTo's counterpart at the same height, but replaces the paper's finite computations by a kernel-checked walk below 1.35e6 and by the certification \|psi(x) - x\| <= (4/5) sqrt(x) for 1500 <= x <= 1e10. It is not integrated here and has no IEANTN receipt.
+
+**Justification `bridge-from-psilog`** — bridged
+  
+  Bridged from Schoenfeld1976PsiLog.v1.psi_log_lower_5_5b via `IEANTN/Bridges/Schoenfeld1976/VerifiedToV1.lean`.
+
+> Schoenfeld1976PsiLog.v1.psi_log_lower_5_5b is this statement verbatim (identical fingerprint) and holds a Comparator receipt (run 50516293746). Not designated: transitively this route rests on more unproved leaves than the single paper citation.
 
 ### `theta_log_5_6`
 
@@ -200,6 +230,12 @@ def theta_log_upper_5_6a : Prop :=
 
 > Asserted on the authority of the paper. Schoenfeld's proof rests on Rosser-Schoenfeld (1975) (their zero-free region with R = 9.645908801 and their table of psi bounds), on the Riemann hypothesis up to the height A = 1894438.51224... of that paper (here the premise), and on his own finite computations of theta and psi. Two of these inputs are nodes: the zero-free region is RosserSchoenfeld.v1.zero_free_region, and the row b = 23 of the psi table is RosserSchoenfeld.v2.psi_error_b23. Neither is imported, deliberately: imports become hypotheses of the challenge, and the conclusion as stated does not need them (the standalone Lean proof described below assumes neither). Transcribed from the scan and rechecked on 2026-11-07. A standalone Lean 4.35 proof exists (RSBounds, Schoenfeld1976Final): it assumes only RiemannHypothesisUpTo's counterpart at the same height, but replaces the paper's finite computations by a kernel-checked walk below 1.35e6 and by the certification \|psi(x) - x\| <= (4/5) sqrt(x) for 1500 <= x <= 1e10. It is not integrated here and has no IEANTN receipt.
 
+**Justification `bridge-from-v2`** — bridged
+  
+  Bridged from Schoenfeld1976.v2.theta_log_upper_5_6a via `IEANTN/Bridges/Schoenfeld1976/VerifiedToV1.lean`.
+
+> Schoenfeld1976.v2.theta_log_upper_5_6a is this statement verbatim (identical fingerprint) and holds a Comparator receipt (run 50516293746). Not designated: transitively this route rests on more unproved leaves than the single paper citation.
+
 ### `psi_theta_log_5_6b`
 
 **Theorem 7*, (5.6b*).** `|ψ(x) − x|` and `|θ(x) − x|` are both `< 0.0077629 x / log x` for
@@ -226,6 +262,12 @@ def psi_theta_log_5_6b : Prop :=
 
 > Asserted on the authority of the paper. Schoenfeld's proof rests on Rosser-Schoenfeld (1975) (their zero-free region with R = 9.645908801 and their table of psi bounds), on the Riemann hypothesis up to the height A = 1894438.51224... of that paper (here the premise), and on his own finite computations of theta and psi. Two of these inputs are nodes: the zero-free region is RosserSchoenfeld.v1.zero_free_region, and the row b = 23 of the psi table is RosserSchoenfeld.v2.psi_error_b23. Neither is imported, deliberately: imports become hypotheses of the challenge, and the conclusion as stated does not need them (the standalone Lean proof described below assumes neither). Transcribed from the scan and rechecked on 2026-11-07. A standalone Lean 4.35 proof exists (RSBounds, Schoenfeld1976Final): it assumes only RiemannHypothesisUpTo's counterpart at the same height, but replaces the paper's finite computations by a kernel-checked walk below 1.35e6 and by the certification \|psi(x) - x\| <= (4/5) sqrt(x) for 1500 <= x <= 1e10. It is not integrated here and has no IEANTN receipt.
 
+**Justification `bridge-from-v2`** — bridged
+  
+  Bridged from Schoenfeld1976.v2.psi_theta_log_5_6b via `IEANTN/Bridges/Schoenfeld1976/VerifiedToV1.lean`.
+
+> Schoenfeld1976.v2.psi_theta_log_5_6b is this statement verbatim (identical fingerprint) and holds a Comparator receipt (run 50516293746). Not designated: transitively this route rests on more unproved leaves than the single paper citation.
+
 ## Limitations
 
 Recorded by the node itself, not derived.
@@ -238,6 +280,7 @@ Recorded by the node itself, not derived.
 ## How this node was made
 
 - **agent** (Claude (Anthropic)) — Drafted the node from the transcription of the paper checked against the scan, under the maintainer's direction. No proof is integrated.
+- **agent** (Gemini (Google)) — Added core-compiled spare identity bridges from Comparator-verified Schoenfeld1976Theorem11.v1, Schoenfeld1976PsiLog.v1, and Schoenfeld1976.v2.
 
 ---
 

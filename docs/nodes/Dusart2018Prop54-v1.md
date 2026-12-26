@@ -38,7 +38,7 @@ def proposition_5_4 : Prop := IEANTN.HasPrimeInInterval.logPower 89693 3
 | Solution | [`Solutions/Dusart2018Prop54.v1`](https://github.com/teorth/IEANTN/tree/main/Solutions/Dusart2018Prop54.v1) |
 | Receipt | [`Dusart2018Prop54.v1.proposition_5_4.json`](https://github.com/teorth/IEANTN/blob/main/receipts/Dusart2018Prop54.v1.proposition_5_4.json) |
 | Evidence | verified (`lean-comparator`) |
-| Sources traced | undetermined |
+| Sources traced | identified |
 | Assumes | [`ButheNumerics.v1.eq_6_2`](ButheNumerics-v1.md#eq_6_2), [`BKLNW.v2.table8_psi_bound_above`](BKLNW-v2.md#table8_psi_bound_above), [`FKS.v3.psi_classical_bound`](FKS-v3.md#psi_classical_bound) |
 | Assumed by | nothing yet |
 
@@ -48,7 +48,7 @@ def proposition_5_4 : Prop := IEANTN.HasPrimeInInterval.logPower 89693 3
 
 **Justification `comparator`** — **designated** — lean-comparator
 
-> Comparator accepted the solution. Run: https://github.com/teorth/IEANTN/actions/runs/50516303187
+> Comparator accepted the solution. Run: https://github.com/teorth/IEANTN/actions/runs/50516303187 Imports, as used in Solutions/Dusart2018Prop54.v1/LargeRange.lean rather than in Dusart's paper (whose route is recorded on Dusart2018.v1): ButheNumerics.v1.eq_6_2 on [1.1e8, e^24], BKLNW.v2.table8_psi_bound_above on [e^24, e^24999] and FKS.v3.psi_classical_bound above e^24999. Below the first range the solution checks a prime ladder in the kernel, so there is no other external input.
 
 ## Limitations
 
@@ -60,6 +60,7 @@ Recorded by the node itself, not derived.
 ## How this node was made
 
 - **agent** (Gemini (Google)) — Completed by Gemini in TEHarness (discovered via ToolsEnabled HALO). Constructed the smooth-predecessor Pocklington prime ladder on `[89693, 1.1e8]`, proved the analytic Chebyshev-to-prime-gap bounds above `1.1e8`, and verified all Lean 4 proofs locally.
+- **agent** (Claude Sonnet 5.6 (Anthropic)) — Checked the solution's inputs against the import list and set imports_status. No statement changes.
 
 ---
 

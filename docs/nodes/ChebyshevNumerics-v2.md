@@ -64,7 +64,7 @@ def psi_le_all : Prop :=
 Recorded by the node itself, not derived.
 
 - Nothing here is a computation, despite the family name. The name is kept because the family is the unit of versioning; renaming it would orphan v1.
-- The constant is not sharp. 1.11 is what Chebyshev.v1.psi_upper_clean uses; the true supremum of psi(n)/n is 1.03883..., attained at n = 113, and that is what the source proves. This node is a convenience statement at the consumer's constant, not an improvement on the literature.
+- The constant is not sharp. 1.11 is what Chebyshev.v1.psi_upper_clean uses; the true supremum of psi(x)/x is psi(113)/113 = 1.0388206..., which the source rounds up to 1.03883 and proves. This node is a convenience statement at the consumer's constant, not an improvement on the literature.
 - No consumer imports this yet. Chebyshev.v1.psi_upper_clean still imports v1, deliberately: strengthening a conclusion a consumer assumes gives that consumer a stronger premise and so a weaker conditional theorem. Migrating it is a separate decision, and until something migrates, v1 remains the version on the network's path.
 - v1 is not deprecated and should not be until something migrates. Both versions are active and both rest on the same receipt.
 

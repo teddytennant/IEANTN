@@ -52,7 +52,7 @@ def theorem_1 : Prop :=
 | Evidence | cited (`literature`) |
 | Sources traced | none |
 | Assumes | nothing recorded |
-| Assumed by | nothing yet |
+| Assumed by | [`Platt2016.v1.theorem_10_1`](Platt2016-v1.md#theorem_10_1) |
 
 **Justification `brown-paper`** — **designated** — literature, Theorem 1 (p. 79), with Lemma 2 (pp. 77-78) for the convergence of the series; Erratum, J. Math. Anal. Appl. 21 (1968), 699
 

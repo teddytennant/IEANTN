@@ -41,7 +41,7 @@ def theorem_2_psi : Prop :=
 | Evidence | cited (`literature`) |
 | Sources traced | none |
 | Assumes | nothing recorded |
-| Assumed by | [`BKLNW.v1.table8_psi_bound`](BKLNW-v1.md#table8_psi_bound), [`BKLNW.v1.table8_psi_bound_above`](BKLNW-v1.md#table8_psi_bound_above), [`BKLNWNumerics.v1.table8_psi_bound`](BKLNWNumerics-v1.md#table8_psi_bound), [`JohnstonYang.v1.theorem_1_1`](JohnstonYang-v1.md#theorem_1_1), [`JohnstonYang.v1.theorem_1_1_table_classical`](JohnstonYang-v1.md#theorem_1_1_table_classical), [`JohnstonYang.v1.theorem_1_1_table_numerical`](JohnstonYang-v1.md#theorem_1_1_table_numerical), [`JohnstonYang.v1.theorem_1_4_psi`](JohnstonYang-v1.md#theorem_1_4_psi) |
+| Assumed by | [`BKLNW.v1.table8_psi_bound`](BKLNW-v1.md#table8_psi_bound), [`BKLNW.v1.table8_psi_bound_above`](BKLNW-v1.md#table8_psi_bound_above), [`BKLNWNumerics.v1.table8_psi_bound`](BKLNWNumerics-v1.md#table8_psi_bound), [`Johnston.v1.theorem_3_2_psi`](Johnston-v1.md#theorem_3_2_psi), [`JohnstonYang.v1.theorem_1_1`](JohnstonYang-v1.md#theorem_1_1), [`JohnstonYang.v1.theorem_1_1_table_classical`](JohnstonYang-v1.md#theorem_1_1_table_classical), [`JohnstonYang.v1.theorem_1_1_table_numerical`](JohnstonYang-v1.md#theorem_1_1_table_numerical), [`JohnstonYang.v1.theorem_1_4_psi`](JohnstonYang-v1.md#theorem_1_4_psi) |
 
 **Justification `buthe2016-paper`** — **designated** — literature, Theorem 2, the psi estimate
 
@@ -68,7 +68,7 @@ def theorem_2_theta : Prop :=
 | Evidence | cited (`literature`) |
 | Sources traced | none |
 | Assumes | nothing recorded |
-| Assumed by | [`JohnstonYang.v1.corollary_1_2`](JohnstonYang-v1.md#corollary_1_2), [`JohnstonYang.v1.corollary_1_3`](JohnstonYang-v1.md#corollary_1_3), [`JohnstonYang.v1.theorem_1_4_pi`](JohnstonYang-v1.md#theorem_1_4_pi), [`JohnstonYang.v1.theorem_1_4_theta`](JohnstonYang-v1.md#theorem_1_4_theta), [`MT.v3.corollary_1`](MT-v3.md#corollary_1) |
+| Assumed by | [`Johnston.v1.theorem_3_2_theta`](Johnston-v1.md#theorem_3_2_theta), [`JohnstonYang.v1.corollary_1_2`](JohnstonYang-v1.md#corollary_1_2), [`JohnstonYang.v1.corollary_1_3`](JohnstonYang-v1.md#corollary_1_3), [`JohnstonYang.v1.theorem_1_4_pi`](JohnstonYang-v1.md#theorem_1_4_pi), [`JohnstonYang.v1.theorem_1_4_theta`](JohnstonYang-v1.md#theorem_1_4_theta), [`JohnstonYang.v2.theorem_1_4_pi`](JohnstonYang-v2.md#theorem_1_4_pi), [`JohnstonYang.v2.theorem_1_4_theta`](JohnstonYang-v2.md#theorem_1_4_theta), [`MT.v3.corollary_1`](MT-v3.md#corollary_1) |
 
 **Justification `buthe2016-paper`** — **designated** — literature, Theorem 2, the theta estimate
 
@@ -126,7 +126,7 @@ def theorem_2_li_minus_pi : Prop :=
 | Evidence | cited (`literature`) |
 | Sources traced | none |
 | Assumes | nothing recorded |
-| Assumed by | [`JohnstonYang.v1.corollary_1_3`](JohnstonYang-v1.md#corollary_1_3), [`JohnstonYang.v1.theorem_1_4_pi`](JohnstonYang-v1.md#theorem_1_4_pi) |
+| Assumed by | [`Johnston.v1.theorem_3_2_li_minus_pi`](Johnston-v1.md#theorem_3_2_li_minus_pi), [`JohnstonYang.v1.corollary_1_3`](JohnstonYang-v1.md#corollary_1_3), [`JohnstonYang.v1.theorem_1_4_pi`](JohnstonYang-v1.md#theorem_1_4_pi), [`JohnstonYang.v2.theorem_1_4_pi`](JohnstonYang-v2.md#theorem_1_4_pi) |
 
 **Justification `buthe2016-paper`** — **designated** — literature, Theorem 2, equation (7.2)
 

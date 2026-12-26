@@ -172,7 +172,7 @@ def theorem_1_4_psi : Prop :=
 | Evidence | cited (`literature`) |
 | Sources traced | traced |
 | Assumes | [`JohnstonYang.v1.theorem_1_1`](JohnstonYang-v1.md#theorem_1_1), [`PlattTrudgian.v1.rh_up_to_exact`](PlattTrudgian-v1.md#rh_up_to_exact), [`Buthe2016.v1.theorem_2_psi`](Buthe2016-v1.md#theorem_2_psi), [`BKLNW.v1.table8_psi_bound`](BKLNW-v1.md#table8_psi_bound), [`Hiary2016.v1.zeta_half_line_bound`](Hiary2016-v1.md#zeta_half_line_bound) |
-| Assumed by | [`JohnstonYang.v1.theorem_1_4_theta`](JohnstonYang-v1.md#theorem_1_4_theta) |
+| Assumed by | [`JohnstonYang.v1.theorem_1_4_theta`](JohnstonYang-v1.md#theorem_1_4_theta), [`JohnstonYang.v2.theorem_1_4_theta`](JohnstonYang-v2.md#theorem_1_4_theta) |
 
 **Justification `jy-paper`** — **designated** — literature, Theorem 1.4, equation (1.7)
 
@@ -281,7 +281,7 @@ Recorded by the node itself, not derived.
 
 - Every conclusion rests on the paper; none is proved in Lean here. Several inputs are named in the notes but are not edges: an unpublished rerun of Buthe's Section 6, Cully-Hugill and Johnston's explicit formula, Ford's zero-free regions, and the authors' recomputed zero-density table.
 - The arXiv v2 text was read, not the journal version. If the journal corrected Theorem 1.4, the two refuted conclusions describe the preprint only.
-- No corrected versions of the two refuted lines are stated. The thresholds 59 for theta and 71 for pi - li pass the direct check up to 1e8, but the paper does not state them.
+- The corrected forms of the two refuted lines, from 59 for theta and 71 for pi - li, are in JohnstonYang.v2. The paper does not state those thresholds.
 - No novelty is claimed. The results are Johnston and Yang's.
 
 ## How this node was made

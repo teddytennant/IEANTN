@@ -88,7 +88,9 @@ One page per node: what it claims, in Lean and in prose, and everything recorded
 | [`Hiary2016.v1`](Hiary2016-v1.md) | paper | 1 | verified |
 | [`HiaryPatelYang.v1`](HiaryPatelYang-v1.md) | paper | 1 | cited |
 | [`Ingham1940.v1`](Ingham1940-v1.md) | paper | 1 | cited |
+| [`Johnston.v1`](Johnston-v1.md) | paper | 13 | refuted |
 | [`JohnstonYang.v1`](JohnstonYang-v1.md) | paper | 9 | refuted |
+| [`JohnstonYang.v2`](JohnstonYang-v2.md) | paper | 2 | asserted |
 | [`KLN.v1`](KLN-v1.md) | paper | 2 | cited |
 | [`Kadiri2005.v1`](Kadiri2005-v1.md) | paper | 1 | cited |
 | [`KadiriLumley.v1`](KadiriLumley-v1.md) | paper | 3 | cited |
@@ -110,6 +112,7 @@ One page per node: what it claims, in Lean and in prose, and everything recorded
 | [`Platt2016.v1`](Platt2016-v1.md) | computation | 1 | computation |
 | [`Platt2017.v1`](Platt2017-v1.md) | computation | 1 | computation |
 | [`PlattTrudgian.v1`](PlattTrudgian-v1.md) | computation | 2 | cited |
+| [`PlattTrudgian2015.v1`](PlattTrudgian2015-v1.md) | paper | 4 | cited |
 | [`PlattTrudgian2021.v1`](PlattTrudgian2021-v1.md) | paper | 2 | cited |
 | [`PlattZeroSum.v1`](PlattZeroSum-v1.md) | standard | 1 | cited |
 | [`PrimeInterval.v1`](PrimeInterval-v1.md) | pipeline | 4 | verified, stale |

@@ -44,13 +44,13 @@ def theorem_10_1 : Prop :=
 | Challenge | `Platt2016.v1.challenge_theorem_10_1` |
 | Source | [Conclusions.lean](https://github.com/teorth/IEANTN/blob/main/IEANTN/Nodes/Platt2016/v1/Conclusions.lean#L29) |
 | Evidence | computation (`numerical`) |
-| Sources traced | undetermined |
-| Assumes | nothing recorded |
+| Sources traced | traced |
+| Assumes | [`Brown1967.v1.theorem_1`](Brown1967-v1.md#theorem_1) |
 | Assumed by | [`HelfgottMajorArcs.v1.theorem_1_1`](HelfgottMajorArcs-v1.md#theorem_1_1), [`HelfgottMajorArcs.v2.theorem_1_1`](HelfgottMajorArcs-v2.md#theorem_1_1) |
 
 **Justification `platt-computation`** — **designated** — numerical, Theorem 10.1, page 3026
 
-> A large rigorous computation, so `numerical` and not `literature`. The analytic inputs of the paper have not been traced here.
+> A large rigorous computation, so `numerical` and not `literature`. Imports, traced from the arXiv:1305.3087 LaTeX source (the published version was not reread for this). Section 3 (Turing's method) takes Booker's formula for N(t) (Artin's conjecture, Turing's method, and the Riemann hypothesis, Section 4) and a bound on the integral of S(t, chi): Rumely's Theorem 2, with Trudgian's revised constants 2.17618 and 0.0679955 given as a personal communication. Trudgian2011.v1 states only the bound for the Riemann zeta function, with other constants, so it is not imported. Section 5 (small q) takes Lemmas 5.4, 5.6 and 5.7 of Booker and Rademacher's convexity bound for L(s, chi). Section 6 (up-sampling) takes the Whittaker-Shannon sampling theorem, cited to Walker, and Weiss's aliasing bound, which Platt proves by citing Brown 1967. Brown1967.v1.theorem_1 is Brown's stronger form and gives Weiss's for real f, so that is the one edge; the other inputs have no node. The rest is the paper's own algorithms run in interval arithmetic.
 
 ## Limitations
 
@@ -61,6 +61,7 @@ Recorded by the node itself, not derived.
 ## How this node was made
 
 - **agent** (Claude Opus 5.5 (claude-opus-5-5), Anthropic) — Transcribed the statements from the sources and wrote this metadata under the direction of the maintainer.
+- **agent** (Claude Sonnet 5.6 (Anthropic)) — Traced the paper's inputs from the arXiv source. No statement changes.
 
 ---
 

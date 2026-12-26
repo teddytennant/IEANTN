@@ -7,16 +7,16 @@ column says what a receipt is presently worth, not merely what was claimed for i
 reason a receipt has stopped standing is below, and `python scripts/ieantn.py status`
 adds the environment detail.
 
-168 node version(s), 339 conclusion(s).  1 state nothing yet.
+171 node version(s), 358 conclusion(s).  1 state nothing yet.
 
 ## Evidence
 
 | Designated justification | Conclusions |
 |---|---:|
-| `asserted` | 4 |
-| `bridged` | 19 |
+| `asserted` | 6 |
+| `bridged` | 20 |
 | `lean-comparator` | 184 |
-| `literature` | 76 |
+| `literature` | 92 |
 | `none-yet` | 23 |
 | `numerical` | 33 |
 
@@ -29,11 +29,11 @@ adds the environment detail.
 | `BKLNW.v1` | active | `table8_psi_bound` | literature | 2 | - |
 | `BKLNW.v1` | active | `table8_psi_bound_above` | literature | 2 | - |
 | `BKLNW.v1` | active | `theta_error_le_one` | bridged | 1 | - |
-| `BKLNW.v1` | active | `thm_1b_table` | refuted | 0 | - |
+| `BKLNW.v1` | active | `thm_1b_table` | refuted | 4 | - |
 | `BKLNW.v2` | active | `corollary_5_1` | lean-comparator | 3 | - |
 | `BKLNW.v2` | active | `table8_psi_bound_above` | lean-comparator | 2 | - |
 | `BKLNW.v3` | active | `corollary_5_1_above` | lean-comparator | 4 | - |
-| `BKLNW.v4` | awaiting-solution | `thm_1b_table` | asserted | 0 | - |
+| `BKLNW.v4` | awaiting-solution | `thm_1b_table` | asserted | 4 | - |
 | `BKLNWNumerics.v1` | stub | `table8_psi_bound` | numerical | 2 | - |
 | `BKLNWNumerics.v1` | stub | `table8_last_row` | numerical | 1 | - |
 | `BKLNWNumerics.v1` | stub | `theta_error_le_one` | numerical | 1 | - |
@@ -180,6 +180,19 @@ adds the environment detail.
 | `Hiary2016.v1` | active | `zeta_half_line_bound` | lean-comparator | 0 | - |
 | `HiaryPatelYang.v1` | stub | `zeta_half_line_bound` | literature | 0 | - |
 | `Ingham1940.v1` | active | `zero_density` | literature | 0 | - |
+| `Johnston.v1` | stub | `theorem_3_2_psi` | literature | 2 | - |
+| `Johnston.v1` | stub | `theorem_3_2_theta` | literature | 4 | - |
+| `Johnston.v1` | stub | `theorem_3_2_li_minus_riemann_pi` | refuted | 2 | - |
+| `Johnston.v1` | stub | `theorem_3_2_li_minus_pi` | literature | 3 | - |
+| `Johnston.v1` | stub | `corollary_3_3_psi` | literature | 2 | - |
+| `Johnston.v1` | stub | `corollary_3_3_theta` | literature | 2 | - |
+| `Johnston.v1` | stub | `corollary_3_3_li_minus_riemann_pi` | refuted | 1 | - |
+| `Johnston.v1` | stub | `corollary_3_3_li_minus_pi` | literature | 2 | - |
+| `Johnston.v1` | stub | `theorem_4_1_psi` | literature | 1 | - |
+| `Johnston.v1` | stub | `theorem_4_1_theta` | literature | 3 | - |
+| `Johnston.v1` | stub | `theorem_4_1_li_minus_riemann_pi` | literature | 3 | - |
+| `Johnston.v1` | stub | `theorem_4_1_li_minus_pi` | literature | 2 | - |
+| `Johnston.v1` | stub | `theorem_5_1` | literature | 3 | - |
 | `JohnstonYang.v1` | stub | `theorem_1_1` | literature | 5 | - |
 | `JohnstonYang.v1` | stub | `theorem_1_1_table_classical` | literature | 5 | - |
 | `JohnstonYang.v1` | stub | `theorem_1_1_table_numerical` | literature | 5 | - |
@@ -189,6 +202,8 @@ adds the environment detail.
 | `JohnstonYang.v1` | stub | `theorem_1_4_theta` | refuted | 4 | - |
 | `JohnstonYang.v1` | stub | `theorem_1_4_pi` | refuted | 3 | - |
 | `JohnstonYang.v1` | stub | `theorem_1_5` | literature | 1 | - |
+| `JohnstonYang.v2` | awaiting-solution | `theorem_1_4_theta` | asserted | 4 | - |
+| `JohnstonYang.v2` | awaiting-solution | `theorem_1_4_pi` | asserted | 4 | - |
 | `KLN.v1` | active | `subconvexity_bound` | bridged | 1 | - |
 | `KLN.v1` | active | `zero_density` | literature | 1 | - |
 | `Kadiri2005.v1` | stub | `zero_free_region` | literature | 2 | - |
@@ -218,10 +233,14 @@ adds the environment detail.
 | `Patel2020.v1` | active | `cheng_graham_lemma_2` | lean-comparator | 0 | - |
 | `Patel2020.v1` | active | `cheng_graham_lemma_3` | lean-comparator | 0 | - |
 | `Platt2015.v1` | stub | `rh_up_to` | numerical | 0 | - |
-| `Platt2016.v1` | stub | `theorem_10_1` | numerical | 0 | - |
+| `Platt2016.v1` | stub | `theorem_10_1` | numerical | 1 | - |
 | `Platt2017.v1` | stub | `rh_up_to` | numerical | 1 | - |
 | `PlattTrudgian.v1` | active | `rh_up_to` | literature | 0 | - |
 | `PlattTrudgian.v1` | active | `rh_up_to_exact` | literature | 0 | - |
+| `PlattTrudgian2015.v1` | stub | `lemma_small_t` | literature | 0 | - |
+| `PlattTrudgian2015.v1` | stub | `theorem_1` | bridged | 0 | - |
+| `PlattTrudgian2015.v1` | stub | `corollary_q` | literature | 2 | - |
+| `PlattTrudgian2015.v1` | stub | `corollary_1` | literature | 2 | - |
 | `PlattTrudgian2021.v1` | stub | `theorem_1_classical` | literature | 3 | - |
 | `PlattTrudgian2021.v1` | stub | `theorem_1_numerical` | literature | 3 | - |
 | `PlattZeroSum.v1` | active | `inv_ordinate_sum_le` | literature | 0 | - |
@@ -393,44 +412,47 @@ downstream.
 
 | Conclusion | Dependants |
 |---|---:|
-| `PlattTrudgian.v1.rh_up_to` | 12 |
-| `PlattTrudgian.v1.rh_up_to_exact` | 11 |
+| `PlattTrudgian.v1.rh_up_to` | 22 |
+| `PlattTrudgian.v1.rh_up_to_exact` | 13 |
 | `ButheNumerics.v1.eq_6_2` | 11 |
+| `Buthe.v1.theorem_2_theta_lower` | 11 |
+| `RosserSchoenfeld1962.v1.equation_3_35` | 9 |
 | `MT.v1.zero_free_region_sharpened` | 9 |
-| `Buthe.v1.theorem_2_theta_lower` | 9 |
-| `RosserSchoenfeld1962.v1.equation_3_35` | 7 |
+| `Buthe2016.v1.theorem_2_theta` | 8 |
+| `Buthe2016.v1.theorem_2_psi` | 8 |
+| `Buthe.v1.theorem_2_psi` | 8 |
 | `OliveiraESilva2014.v1.even_up_to_4e18` | 7 |
 | `FKS2.v1.corollary_14` | 7 |
 | `FKBJ.v1.rh_up_to` | 7 |
-| `Buthe2016.v1.theorem_2_psi` | 7 |
 | `ZetaZeroLocations.v1.located_0_1000` | 6 |
+| `MT.v1.zero_free_region` | 6 |
 | `Kadiri2005.v1.zero_free_region` | 6 |
 | `KLN.v1.subconvexity_bound` | 6 |
 | `FKS.v3.psi_classical_bound` | 6 |
 | `DudekPlatt.v3.criterion` | 6 |
-| `Buthe.v1.theorem_2_psi` | 6 |
 | `BKLNW.v2.table8_psi_bound_above` | 6 |
 | `ZetaLogDeriv.v1.logDeriv_functional_equation` | 5 |
 | `RamareSaouter2003.v1.prime_in_short_interval` | 5 |
 | `PlattTrudgian2021.v1.theorem_1_numerical` | 5 |
 | `Hiary2016.v1.zeta_half_line_bound` | 5 |
-| `Buthe2016.v1.theorem_2_theta` | 5 |
 | `Buthe.v1.table_1_interval_bounds` | 5 |
 | `BKLNW.v2.corollary_5_1` | 5 |
+| `BKLNW.v1.corollary_5_1` | 5 |
 | `ZetaZeroes.v1.zeroes_off_axis_in_strip` | 4 |
 | `ZeroCount.v1.rvm_error_bound` | 4 |
 | `RosserSchoenfeld1962.v4.equation_3_36` | 4 |
 | `Platt2017.v1.rh_up_to` | 4 |
-| `MT.v1.zero_free_region` | 4 |
 | `FKSNumerics.v1.psi_classical_mid_range` | 4 |
 | `FKS2.v2.theorem_3` | 4 |
 | `FKS.v1.psi_classical_bound` | 4 |
+| `Buthe2016.v1.theorem_2_li_minus_pi` | 4 |
 | `BKLNW.v1.table8_psi_bound` | 4 |
 | `ZetaZeroes.v1.finite_zeroes_on_compact` | 3 |
 | `ZetaZeroLocations.v1.unique_0_1000` | 3 |
 | `ZetaHadamard.v1.logDeriv_partial_fractions` | 3 |
 | `Schoenfeld1976Numerics.v1.psi_error_b23` | 3 |
 | `Richstein2001.v1.even_up_to_4e14` | 3 |
+| `Johnston.v1.theorem_3_2_psi` | 3 |
 | `FKSNumerics.v1.psi_classical_above_e200000` | 3 |
 | `FKS2Numerics.v1.corollary_22_mid_range` | 3 |
 | `Buthe.v4.theorem_2_theta` | 3 |
@@ -446,13 +468,18 @@ downstream.
 | `Ramare1995.v1.theorem_2` | 2 |
 | `PrimeInterval.v1.numericalBound_hasPrimeInInterval` | 2 |
 | `PlattZeroSum.v1.inv_ordinate_sum_le` | 2 |
+| `PlattTrudgian2015.v1.theorem_1` | 2 |
 | `Platt2016.v1.theorem_10_1` | 2 |
 | `Platt2015.v1.rh_up_to` | 2 |
 | `MT.v2.corollary_1` | 2 |
 | `LowZeroes.v1.no_zeroes_below_first_ordinate` | 2 |
 | `KadiriLumley.v1.table_2` | 2 |
 | `KLN.v1.zero_density` | 2 |
+| `JohnstonYang.v1.theorem_1_4_psi` | 2 |
 | `JohnstonYang.v1.corollary_1_2` | 2 |
+| `Johnston.v1.theorem_4_1_psi` | 2 |
+| `Johnston.v1.theorem_3_2_theta` | 2 |
+| `Johnston.v1.corollary_3_3_li_minus_pi` | 2 |
 | `HelfgottTernary.v1.zero_count_3_95` | 2 |
 | `HelfgottPlatt2013.v1.proth_ladders` | 2 |
 | `GammaAsymptotics.v2.digamma_sub_log_isBigO_strip` | 2 |
@@ -462,11 +489,9 @@ downstream.
 | `CH2.v2.proposition_2_4_upper` | 2 |
 | `CH2.v2.proposition_2_4_lower` | 2 |
 | `ButheNumerics.v1.li_minus_pi_below_1e7` | 2 |
-| `Buthe2016.v1.theorem_2_li_minus_pi` | 2 |
 | `Buthe2016.v1.theorem_1_table2` | 2 |
 | `BKLNWNumerics.v1.table8_last_row` | 2 |
 | `BKLNW.v1.table8_psi_bound_above` | 2 |
-| `BKLNW.v1.corollary_5_1` | 2 |
 | `ZetaZeroLocations.v9.located_8000_9000` | 1 |
 | `ZetaZeroLocations.v9.count_8000_9000` | 1 |
 | `ZetaZeroLocations.v8.located_7000_8000` | 1 |
@@ -499,15 +524,22 @@ downstream.
 | `Ramare1995.v2.theorem_1` | 1 |
 | `Ramare1995.v1.theorem_1` | 1 |
 | `PlattTrudgian2021.v1.theorem_1_classical` | 1 |
+| `PlattTrudgian2015.v1.lemma_small_t` | 1 |
+| `PlattTrudgian2015.v1.corollary_q` | 1 |
 | `OliveiraESilva2014.v1.maximal_prime_gaps` | 1 |
 | `MontgomeryVaughan1973.v1.theorem_2` | 1 |
 | `MTY.v1.korobov_vinogradov_region` | 1 |
 | `MTY.v1.classical_zero_free_region` | 1 |
 | `KadiriLumley.v1.prime_in_interval_above_exp_60` | 1 |
 | `KadiriLumley.v1.prime_in_interval_above_exp_59` | 1 |
-| `JohnstonYang.v1.theorem_1_4_psi` | 1 |
+| `JohnstonYang.v2.theorem_1_4_theta` | 1 |
 | `JohnstonYang.v1.theorem_1_1_table_classical` | 1 |
 | `JohnstonYang.v1.theorem_1_1` | 1 |
+| `Johnston.v1.theorem_4_1_theta` | 1 |
+| `Johnston.v1.theorem_4_1_li_minus_pi` | 1 |
+| `Johnston.v1.theorem_3_2_li_minus_pi` | 1 |
+| `Johnston.v1.corollary_3_3_theta` | 1 |
+| `Johnston.v1.corollary_3_3_psi` | 1 |
 | `FKSInputs.v1.perron` | 1 |
 | `FKSInputs.v1.density_bound` | 1 |
 | `FKS2.v1.corollary_22` | 1 |
@@ -530,8 +562,10 @@ downstream.
 | `ButheNumerics.v3.neg_lemma_3_constant_gt_at_10` | 1 |
 | `ButheNumerics.v1.li_minus_riemann_pi_below_1e7` | 1 |
 | `Buthe2016Psi.v1.strong_psi` | 1 |
+| `Buthe2016.v2.theorem_2_li_minus_riemann_pi` | 1 |
 | `Buthe.v3.lemma_3_bounds` | 1 |
 | `Buthe.v2.lemma_3_positivity` | 1 |
+| `Brown1967.v1.theorem_1` | 1 |
 
 ## Inactive nodes
 
