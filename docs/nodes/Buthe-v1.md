@@ -62,7 +62,7 @@ def theorem_2_theta : Prop :=
 | Evidence | refuted (`literature`) |
 | Sources traced | traced |
 | Assumes | [`FKBJ.v1.rh_up_to`](FKBJ-v1.md#rh_up_to) |
-| Assumed by | [`Schoenfeld1976Theorem11.v1.theta_theorem_11`](Schoenfeld1976Theorem11-v1.md#theta_theorem_11) |
+| Assumed by | nothing yet |
 
 **Justification `buthe-paper`** — **designated** — literature, Theorem 2, equation (1.6)
 
@@ -88,7 +88,7 @@ def theorem_2_theta_lower : Prop :=
 | Evidence | cited (`literature`) |
 | Sources traced | traced |
 | Assumes | [`FKBJ.v1.rh_up_to`](FKBJ-v1.md#rh_up_to) |
-| Assumed by | [`BKLNW.v1.corollary_5_1`](BKLNW-v1.md#corollary_5_1), [`BKLNW.v1.corollary_5_1_above`](BKLNW-v1.md#corollary_5_1_above), [`BKLNW.v1.theta_error_le_one`](BKLNW-v1.md#theta_error_le_one), [`BKLNW.v2.corollary_5_1`](BKLNW-v2.md#corollary_5_1), [`BKLNW.v3.corollary_5_1_above`](BKLNW-v3.md#corollary_5_1_above), [`BKLNWNumerics.v1.theta_error_le_one`](BKLNWNumerics-v1.md#theta_error_le_one), [`Buthe.v1.theorem_2_li_gt_pi`](Buthe-v1.md#theorem_2_li_gt_pi), [`Schoenfeld1976.v2.psi_theta_log_5_6b`](Schoenfeld1976-v2.md#psi_theta_log_5_6b), [`Schoenfeld1976.v2.theta_log_upper_5_6a`](Schoenfeld1976-v2.md#theta_log_upper_5_6a), [`Schoenfeld1976Theorem11.v1.theta_theorem_11`](Schoenfeld1976Theorem11-v1.md#theta_theorem_11) |
+| Assumed by | [`BKLNW.v1.corollary_5_1`](BKLNW-v1.md#corollary_5_1), [`BKLNW.v1.corollary_5_1_above`](BKLNW-v1.md#corollary_5_1_above), [`BKLNW.v1.theta_error_le_one`](BKLNW-v1.md#theta_error_le_one), [`BKLNW.v2.corollary_5_1`](BKLNW-v2.md#corollary_5_1), [`BKLNW.v3.corollary_5_1_above`](BKLNW-v3.md#corollary_5_1_above), [`BKLNWNumerics.v1.theta_error_le_one`](BKLNWNumerics-v1.md#theta_error_le_one), [`Buthe.v1.theorem_2_li_gt_pi`](Buthe-v1.md#theorem_2_li_gt_pi), [`Schoenfeld1976.v2.psi_theta_log_5_6b`](Schoenfeld1976-v2.md#psi_theta_log_5_6b), [`Schoenfeld1976.v2.theta_log_upper_5_6a`](Schoenfeld1976-v2.md#theta_log_upper_5_6a) |
 
 **Justification `buthe-paper`** — **designated** — literature, Theorem 2, equation (1.7)
 
@@ -216,7 +216,7 @@ def table_1_interval_bounds : Prop :=
 | Evidence | cited (`literature`) |
 | Sources traced | traced |
 | Assumes | nothing recorded |
-| Assumed by | [`ButheTable2.v1.table_2_interval_bounds`](ButheTable2-v1.md#table_2_interval_bounds), [`ButheTheorem2.v1.theorem_2_psi`](ButheTheorem2-v1.md#theorem_2_psi), [`ButheTheorem2.v1.theorem_2_theta_lower`](ButheTheorem2-v1.md#theorem_2_theta_lower), [`ButheTheorem2RiemannPi.v1.theorem_2_li_minus_riemann_pi`](ButheTheorem2RiemannPi-v1.md#theorem_2_li_minus_riemann_pi) |
+| Assumed by | [`ButheTable2.v1.table_2_interval_bounds`](ButheTable2-v1.md#table_2_interval_bounds), [`ButheTheorem2.v1.theorem_2_psi`](ButheTheorem2-v1.md#theorem_2_psi), [`ButheTheorem2.v1.theorem_2_theta_lower`](ButheTheorem2-v1.md#theorem_2_theta_lower), [`ButheTheorem2Pi.v2.theorem_2_li_minus_pi`](ButheTheorem2Pi-v2.md#theorem_2_li_minus_pi), [`ButheTheorem2RiemannPi.v1.theorem_2_li_minus_riemann_pi`](ButheTheorem2RiemannPi-v1.md#theorem_2_li_minus_riemann_pi) |
 
 **Justification `buthe-paper`** — **designated** — literature, Table 1 and its caption, "Upper and lower bounds M_psi^pm(x) for (t - psi(t))/sqrt(t) in [x, 2x]"
 

@@ -45,7 +45,7 @@ noncomputable def li_minus_pi_below_1e7 : Prop :=
 | Evidence | verified (`lean-comparator`) |
 | Sources traced | identified |
 | Assumes | [`ButheNumerics.v1.eq_6_2`](ButheNumerics-v1.md#eq_6_2) |
-| Assumed by | nothing yet |
+| Assumed by | [`ButheTheorem2Pi.v2.theorem_2_li_minus_pi`](ButheTheorem2Pi-v2.md#theorem_2_li_minus_pi) |
 
 **Justification `unjustified`** — none-yet
 

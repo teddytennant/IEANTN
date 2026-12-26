@@ -50,7 +50,7 @@ def proposition_13 : Prop :=
 | Receipt state | verified under Mathlib 5b1c36187593 -> 71a80585ee49 |
 | Sources traced | none |
 | Assumes | nothing recorded |
-| Assumed by | [`FKS2.v1.corollary_14`](FKS2-v1.md#corollary_14), [`FKS2.v1.corollary_22`](FKS2-v1.md#corollary_22), [`FKS2.v1.corollary_23`](FKS2-v1.md#corollary_23), [`FKS2.v1.corollary_26`](FKS2-v1.md#corollary_26) |
+| Assumed by | nothing yet |
 
 **Justification `fks2-paper-proposition-13`** — literature, Proposition 13 (epsilon_asymp_theta_prop)
 

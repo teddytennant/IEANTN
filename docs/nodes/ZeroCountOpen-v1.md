@@ -76,7 +76,7 @@ def rvm_error_bound_open : Prop :=
 | Evidence | verified (`lean-comparator`) |
 | Sources traced | identified |
 | Assumes | [`ZeroCount.v1.rvm_error_bound`](ZeroCount-v1.md#rvm_error_bound), [`ZetaZeroes.v1.finite_zeroes_on_compact`](ZetaZeroes-v1.md#finite_zeroes_on_compact), [`ZetaZeroes.v1.zeroes_off_axis_in_strip`](ZetaZeroes-v1.md#zeroes_off_axis_in_strip) |
-| Assumed by | nothing yet |
+| Assumed by | [`FKSTransfer.v1.psi_classical_above_e200000`](FKSTransfer-v1.md#psi_classical_above_e200000) |
 
 **Justification `folklore-lean`** — none-yet
 

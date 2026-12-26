@@ -15,13 +15,15 @@ One page per node: what it claims, in Lean and in prose, and everything recorded
 | [`Brown1967.v1`](Brown1967-v1.md) | paper | 1 | cited |
 | [`Buthe.v1`](Buthe-v1.md) | paper | 8 | refuted |
 | [`Buthe.v2`](Buthe-v2.md) | pipeline | 2 | refuted |
-| [`Buthe.v3`](Buthe-v3.md) | pipeline | 1 | unjustified |
+| [`Buthe.v3`](Buthe-v3.md) | pipeline | 1 | verified |
 | [`Buthe.v4`](Buthe-v4.md) | paper | 1 | cited |
 | [`Buthe.v5`](Buthe-v5.md) | pipeline | 1 | verified |
 | [`Buthe.v6`](Buthe-v6.md) | pipeline | 1 | verified |
 | [`Buthe2016.v1`](Buthe2016-v1.md) | paper | 6 | refuted |
 | [`Buthe2016.v2`](Buthe2016-v2.md) | paper | 1 | asserted |
 | [`Buthe2016.v3`](Buthe2016-v3.md) | paper | 3 | cited |
+| [`Buthe2016Psi.v1`](Buthe2016Psi-v1.md) | paper | 1 | cited |
+| [`Buthe2016Repair.v1`](Buthe2016Repair-v1.md) | pipeline | 4 | verified |
 | [`ButheNumerics.v1`](ButheNumerics-v1.md) | computation | 5 | refuted |
 | [`ButheNumerics.v2`](ButheNumerics-v2.md) | computation | 1 | verified |
 | [`ButheNumerics.v3`](ButheNumerics-v3.md) | computation | 1 | verified |
@@ -30,6 +32,7 @@ One page per node: what it claims, in Lean and in prose, and everything recorded
 | [`ButheTable2.v1`](ButheTable2-v1.md) | pipeline | 1 | verified |
 | [`ButheTheorem2.v1`](ButheTheorem2-v1.md) | pipeline | 2 | verified |
 | [`ButheTheorem2Pi.v1`](ButheTheorem2Pi-v1.md) | pipeline | 1 | verified |
+| [`ButheTheorem2Pi.v2`](ButheTheorem2Pi-v2.md) | pipeline | 1 | verified |
 | [`ButheTheorem2RiemannPi.v1`](ButheTheorem2RiemannPi-v1.md) | pipeline | 1 | verified |
 | [`CH2.v1`](CH2-v1.md) | paper | 4 | verified |
 | [`CH2.v2`](CH2-v2.md) | pipeline | 2 | verified, stale |
@@ -46,6 +49,7 @@ One page per node: what it claims, in Lean and in prose, and everything recorded
 | [`DudekPlatt.v4`](DudekPlatt-v4.md) | paper | 1 | verified |
 | [`DudekPlatt.v5`](DudekPlatt-v5.md) | paper | 1 | verified |
 | [`DudekPlatt.v6`](DudekPlatt-v6.md) | paper | 2 | verified |
+| [`DudekPlatt.v7`](DudekPlatt-v7.md) | paper | 2 | verified |
 | [`DudekPlattNumerics.v1`](DudekPlattNumerics-v1.md) | computation | 1 | computation |
 | [`DudekPlattNumerics.v2`](DudekPlattNumerics-v2.md) | computation | 2 | verified |
 | [`DudekPlattNumerics.v3`](DudekPlattNumerics-v3.md) | computation | 1 | computation |
@@ -66,13 +70,18 @@ One page per node: what it claims, in Lean and in prose, and everything recorded
 | [`FKS2Numerics.v1`](FKS2Numerics-v1.md) | computation | 5 | refuted |
 | [`FKS2PiFloor.v1`](FKS2PiFloor-v1.md) | computation | 1 | verified |
 | [`FKS2ThetaFloor.v1`](FKS2ThetaFloor-v1.md) | standard | 1 | verified |
+| [`FKSAsymptotic.v1`](FKSAsymptotic-v1.md) | pipeline | 4 | verified |
+| [`FKSInputs.v1`](FKSInputs-v1.md) | paper | 2 | unjustified |
 | [`FKSNumerics.v1`](FKSNumerics-v1.md) | computation | 2 | cited |
 | [`FKSRescaling.v1`](FKSRescaling-v1.md) | computation | 2 | verified |
+| [`FKSTransfer.v1`](FKSTransfer-v1.md) | pipeline | 1 | verified |
 | [`GammaAsymptotics.v1`](GammaAsymptotics-v1.md) | standard | 1 | verified |
 | [`GammaAsymptotics.v2`](GammaAsymptotics-v2.md) | standard | 1 | verified |
 | [`Goldbach.v1`](Goldbach-v1.md) | paper | 6 | verified |
+| [`Goldbach.v2`](Goldbach-v2.md) | paper | 1 | verified |
 | [`GuthMaynard2024.v1`](GuthMaynard2024-v1.md) | paper | 2 | cited |
 | [`HelfgottMajorArcs.v1`](HelfgottMajorArcs-v1.md) | paper | 1 | cited |
+| [`HelfgottMajorArcs.v2`](HelfgottMajorArcs-v2.md) | paper | 1 | verified |
 | [`HelfgottPlatt2013.v1`](HelfgottPlatt2013-v1.md) | paper | 2 | computation |
 | [`HelfgottPlatt2013.v2`](HelfgottPlatt2013-v2.md) | paper | 1 | verified |
 | [`HelfgottTernary.v1`](HelfgottTernary-v1.md) | paper | 1 | asserted |
@@ -85,6 +94,7 @@ One page per node: what it claims, in Lean and in prose, and everything recorded
 | [`KadiriLumley.v1`](KadiriLumley-v1.md) | paper | 3 | cited |
 | [`KadiriLumley.v2`](KadiriLumley-v2.md) | paper | 1 | verified |
 | [`KadiriLumley60.v1`](KadiriLumley60-v1.md) | pipeline | 1 | verified |
+| [`KadiriLumley60.v2`](KadiriLumley60-v2.md) | pipeline | 1 | verified |
 | [`Lcm.v1`](Lcm-v1.md) | paper | 1 | verified, stale |
 | [`Lcm.v2`](Lcm-v2.md) | pipeline | 1 | verified, stale |
 | [`LeanCertTheta.v1`](LeanCertTheta-v1.md) | computation | 2 | verified |
@@ -94,7 +104,7 @@ One page per node: what it claims, in Lean and in prose, and everything recorded
 | [`MT.v3`](MT-v3.md) | pipeline | 1 | verified |
 | [`MTY.v1`](MTY-v1.md) | paper | 3 | cited |
 | [`MontgomeryVaughan1973.v1`](MontgomeryVaughan1973-v1.md) | paper | 1 | cited |
-| [`OliveiraESilva2014.v1`](OliveiraESilva2014-v1.md) | computation | 1 | computation |
+| [`OliveiraESilva2014.v1`](OliveiraESilva2014-v1.md) | computation | 2 | computation |
 | [`Patel2020.v1`](Patel2020-v1.md) | paper | 3 | verified |
 | [`Platt2015.v1`](Platt2015-v1.md) | computation | 1 | computation |
 | [`Platt2016.v1`](Platt2016-v1.md) | computation | 1 | computation |
@@ -104,7 +114,10 @@ One page per node: what it claims, in Lean and in prose, and everything recorded
 | [`PlattZeroSum.v1`](PlattZeroSum-v1.md) | standard | 1 | cited |
 | [`PrimeInterval.v1`](PrimeInterval-v1.md) | pipeline | 4 | verified, stale |
 | [`PrimesBetweenCubes.v1`](PrimesBetweenCubes-v1.md) | paper | 1 | cited |
+| [`Ramare1995.v1`](Ramare1995-v1.md) | paper | 3 | cited |
+| [`Ramare1995.v2`](Ramare1995-v2.md) | paper | 2 | verified |
 | [`RamareSaouter2003.v1`](RamareSaouter2003-v1.md) | paper | 1 | cited |
+| [`RamareSaouter2003.v2`](RamareSaouter2003-v2.md) | paper | 1 | verified |
 | [`Richstein2001.v1`](Richstein2001-v1.md) | computation | 1 | computation |
 | [`Rosser1941.v1`](Rosser1941-v1.md) | paper | 1 | cited |
 | [`RosserSchoenfeld.v1`](RosserSchoenfeld-v1.md) | paper | 2 | cited |

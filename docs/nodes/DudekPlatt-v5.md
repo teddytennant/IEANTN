@@ -57,6 +57,12 @@ noncomputable def ramanujan_inequality_3159 : Prop :=
 
 > Comparator accepted the solution. Run: https://github.com/teorth/IEANTN/actions/runs/50516156937
 
+**Justification `bridge-from-v7`** — bridged
+  
+  Bridged from DudekPlatt.v7.ramanujan_inequality_3158_442 via `IEANTN/Bridges/DudekPlatt/V7ToV5.lean`.
+
+> An alternative via the quantitative gap of DudekPlatt.v7. It uses only the two tail bounds of FKSNumerics.v1, without the sign criterion or FKS2. The direct Comparator receipt remains designated.
+
 ## Limitations
 
 Recorded by the node itself, not derived.

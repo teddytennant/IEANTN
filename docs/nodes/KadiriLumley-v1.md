@@ -81,6 +81,12 @@ def prime_in_interval_above_exp_60 : Prop :=
 
 > As for the row above, and from the same transcription; Delta = 1 966 196 911 agrees with Table 2. This is the sharper of the two and the one that sets the final odd-Goldbach height; the exp(59) row is needed to reach it. Imports traced as for the exp(59) row, with the same two edges; this row also runs at sigma_0 = 0.93.
 
+**Justification `proved-row60-v2`** — bridged
+  
+  Bridged from KadiriLumley60.v2.prime_in_interval_above_exp_60 via `IEANTN/Bridges/KadiriLumley/Row60ToV1.lean`.
+
+> The same statement, proved as KadiriLumley60.v2 with Rosser and Schoenfeld's (3.36) in place of BKLNW Corollary 5.1. Not designated until KadiriLumley60.v2 has a receipt.
+
 ### `table_2`
 
 **Theorem 1.1, for every row of Table 2.**
@@ -107,7 +113,7 @@ def table_2 : Prop :=
 | Evidence | cited (`literature`) |
 | Sources traced | traced |
 | Assumes | [`Kadiri2005.v1.zero_free_region`](Kadiri2005-v1.md#zero_free_region), [`Platt2017.v1.rh_up_to`](Platt2017-v1.md#rh_up_to) |
-| Assumed by | nothing yet |
+| Assumed by | [`Goldbach.v2.odd_up_to_kadiri_lumley`](Goldbach-v2.md#odd_up_to_kadiri_lumley), [`RamareSaouter2003.v2.prime_in_short_interval`](RamareSaouter2003-v2.md#prime_in_short_interval) |
 
 **Justification `kadiri-lumley-table-2`** — **designated** — literature, Theorem 1.1 with every row of Table 2
 

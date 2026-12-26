@@ -40,7 +40,7 @@ def theorem_2_psi : Prop :=
 | Evidence | verified (`lean-comparator`) |
 | Sources traced | identified |
 | Assumes | [`ButheNumerics.v1.eq_6_2`](ButheNumerics-v1.md#eq_6_2), [`Buthe.v1.table_1_interval_bounds`](Buthe-v1.md#table_1_interval_bounds) |
-| Assumed by | nothing yet |
+| Assumed by | [`Schoenfeld1976Theorem11.v1.theta_theorem_11`](Schoenfeld1976Theorem11-v1.md#theta_theorem_11) |
 
 **Justification `unjustified`** — none-yet
 

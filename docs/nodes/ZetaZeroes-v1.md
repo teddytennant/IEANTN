@@ -83,7 +83,7 @@ def zeroes_off_axis_in_strip : Prop :=
 | Evidence | verified (`lean-comparator`) |
 | Sources traced | none |
 | Assumes | nothing recorded |
-| Assumed by | [`ZeroCountOpen.v1.hasRvMBound`](ZeroCountOpen-v1.md#hasRvMBound), [`ZeroCountOpen.v1.ioc_bound_to_ioo`](ZeroCountOpen-v1.md#ioc_bound_to_ioo), [`ZeroCountOpen.v1.rvm_error_bound_open`](ZeroCountOpen-v1.md#rvm_error_bound_open) |
+| Assumed by | [`FKSTransfer.v1.psi_classical_above_e200000`](FKSTransfer-v1.md#psi_classical_above_e200000), [`ZeroCountOpen.v1.hasRvMBound`](ZeroCountOpen-v1.md#hasRvMBound), [`ZeroCountOpen.v1.ioc_bound_to_ioo`](ZeroCountOpen-v1.md#ioc_bound_to_ioo), [`ZeroCountOpen.v1.rvm_error_bound_open`](ZeroCountOpen-v1.md#rvm_error_bound_open) |
 
 **Justification `unjustified`** — none-yet
 

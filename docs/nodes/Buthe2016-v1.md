@@ -183,7 +183,7 @@ def theorem_1_table2 : Prop :=
 | Evidence | computation (`numerical`) |
 | Sources traced | traced |
 | Assumes | nothing recorded |
-| Assumed by | [`KadiriLumley60.v1.prime_in_interval_above_exp_60`](KadiriLumley60-v1.md#prime_in_interval_above_exp_60) |
+| Assumed by | [`KadiriLumley60.v1.prime_in_interval_above_exp_60`](KadiriLumley60-v1.md#prime_in_interval_above_exp_60), [`KadiriLumley60.v2.prime_in_interval_above_exp_60`](KadiriLumley60-v2.md#prime_in_interval_above_exp_60) |
 
 **Justification `buthe2016-table2`** — **designated** — numerical, Theorem 1, via Table 2
 

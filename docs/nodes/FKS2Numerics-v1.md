@@ -114,7 +114,7 @@ def theta_asymp_ge_one_below_e30 : Prop :=
 | Evidence | bridged (`bridged`) |
 | Sources traced | none |
 | Assumes | nothing recorded |
-| Assumed by | [`FKS2.v1.corollary_14`](FKS2-v1.md#corollary_14), [`FKS2.v1.corollary_22`](FKS2-v1.md#corollary_22), [`FKS2.v1.corollary_23`](FKS2-v1.md#corollary_23), [`FKS2.v1.corollary_26`](FKS2-v1.md#corollary_26) |
+| Assumed by | nothing yet |
 
 **Justification `fks2-small-range-computation`** — numerical, the proof of Corollary 14, where the minimum of epsilon_theta,asymp on [2, e^30] is recorded as roughly 2.6271 at x = 2
 

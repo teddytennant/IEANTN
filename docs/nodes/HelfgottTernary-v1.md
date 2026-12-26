@@ -41,7 +41,7 @@ def zero_count_3_95 : Prop :=
 | Evidence | asserted (`asserted`) |
 | Sources traced | traced |
 | Assumes | nothing recorded |
-| Assumed by | [`HelfgottMajorArcs.v1.theorem_1_1`](HelfgottMajorArcs-v1.md#theorem_1_1) |
+| Assumed by | [`HelfgottMajorArcs.v1.theorem_1_1`](HelfgottMajorArcs-v1.md#theorem_1_1), [`HelfgottMajorArcs.v2.theorem_1_1`](HelfgottMajorArcs-v2.md#theorem_1_1) |
 
 **Justification `helfgott-book`** — **designated** — asserted, Part I, display (3.95) and footnote 5, page 86; N(T, chi) is defined on page 85
 

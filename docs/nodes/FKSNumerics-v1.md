@@ -49,7 +49,7 @@ def psi_classical_mid_range : Prop :=
 | Evidence | computation (`numerical`) |
 | Sources traced | none |
 | Assumes | nothing recorded |
-| Assumed by | [`BKLNWTable8LastRow.v1.table8_last_row`](BKLNWTable8LastRow-v1.md#table8_last_row), [`FKS.v3.psi_bound_all_x`](FKS-v3.md#psi_bound_all_x), [`FKS.v3.psi_classical_bound`](FKS-v3.md#psi_classical_bound) |
+| Assumed by | [`BKLNWTable8LastRow.v1.table8_last_row`](BKLNWTable8LastRow-v1.md#table8_last_row), [`DudekPlatt.v7.ramanujan_gap`](DudekPlatt-v7.md#ramanujan_gap), [`FKS.v3.psi_bound_all_x`](FKS-v3.md#psi_bound_all_x), [`FKS.v3.psi_classical_bound`](FKS-v3.md#psi_classical_bound) |
 
 **Justification `fks-lemma-5-3-interpolation`** — numerical, the proof of Lemma 5.3 (arXiv:2204.02588 v2 and v3 numbering): its grid, its table, and the check 121.096 (b_{i+1}/R)^{3/2} exp(-2 sqrt(b_{i+1}/R)) > eps(exp(b_i))
 
@@ -70,9 +70,15 @@ Theorem 1.2 says that for `log x₀ > 1000`, and `R ≤ 5.573412` a zero-free-re
 `log x₀ = 200000`, where the table prints `121.0360` (arXiv v2 and v3 alike). The proof of
 Corollary 1.4 uses exactly this for `log x > 200000`.
 
+**Mesh correction.** With the constants of §5 and `K = 100000` as in Table 6, (5.2) gives
+`121.036070514…`, above the printed bound. Use `K = 200000` instead: (5.2) gives `121.032655107…`.
+See `FKSAsymptotic.v1` for the comparisons in `K` and `log t₀` and the proof of the `121.0360`
+bound on (5.2) at `K = 200000`. Its solution's `audit.py` gives the interval calculations.
+This is a discrepancy in the numerical justification, not a counterexample to the bound on `Eψ`.
+
 **Provisional.** Theorem 1.2 is analysis, not a computation. This conclusion is here so that an
 assembled `FKS` has an edge to import while no node states Theorem 1.2; once one does, with `A(x₀)`
-as a function, this should shrink to the evaluation `A(e²⁰⁰⁰⁰⁰) ≤ 121.0360`.
+as a function, this should shrink to the evaluation `A(e²⁰⁰⁰⁰⁰) ≤ 121.0360` at `K = 200000`.
 
 ```lean
 def psi_classical_above_e200000 : Prop :=
@@ -83,23 +89,29 @@ def psi_classical_above_e200000 : Prop :=
 |---|---|
 | Lean name | `FKSNumerics.v1.psi_classical_above_e200000` |
 | Challenge | `FKSNumerics.v1.challenge_psi_classical_above_e200000` |
-| Source | [Conclusions.lean](https://github.com/teorth/IEANTN/blob/main/IEANTN/Nodes/FKSNumerics/v1/Conclusions.lean#L114) |
+| Source | [Conclusions.lean](https://github.com/teorth/IEANTN/blob/main/IEANTN/Nodes/FKSNumerics/v1/Conclusions.lean#L120) |
 | Evidence | cited (`literature`) |
 | Sources traced | traced |
 | Assumes | [`KLN.v1.subconvexity_bound`](KLN-v1.md#subconvexity_bound), [`MT.v1.zero_free_region_sharpened`](MT-v1.md#zero_free_region_sharpened), [`PlattTrudgian.v1.rh_up_to`](PlattTrudgian-v1.md#rh_up_to) |
-| Assumed by | [`FKS.v3.psi_bound_all_x`](FKS-v3.md#psi_bound_all_x), [`FKS.v3.psi_classical_bound`](FKS-v3.md#psi_classical_bound) |
+| Assumed by | [`DudekPlatt.v7.ramanujan_gap`](DudekPlatt-v7.md#ramanujan_gap), [`FKS.v3.psi_bound_all_x`](FKS-v3.md#psi_bound_all_x), [`FKS.v3.psi_classical_bound`](FKS-v3.md#psi_classical_bound) |
 
 **Justification `fks-theorem-1-2-row`** — **designated** — literature, Theorem 1.2 (arXiv:2204.02588 v2 and v3 numbering) and its table of A(x0), the row log x0 = 200000
 
-> Theorem 1.2: for log x0 > 1000 and R <= 5.573412 a zero-free-region constant, E_psi(x) <= A(x0) (log x/R)^{3/2} exp(-2 sqrt(log x/R)) for all x >= x0, with A(x0) given by the paper's formula; "each pair (x0, A(x0))" of its table gives such a bound with R = 5.5666305. The row log x0 = 200000 has A = 121.0360 in v2 and v3 alike, and the proof of Corollary 1.4 uses exactly this for log x > 200000. Unlike the middle range, this quantifies over all x >= e^200000 and rests on analytic inputs, so it is traced rather than none, as DudekPlattNumerics.v1 draws the line. Edges: the zero-free region (MT.v1); the verification height H0, which enters A(x0) through B1(H0, T) (PlattTrudgian.v1); and the zero-density constants c1 = 17.4194 and c2 = 2.9089 on sigma in [0.9, 1] from Theorem 2.7 (KLN.v1). Not edges: Dudek's Perron formula under Cully-Hugill and Johnston's hypotheses, the N(T) bound of Lemma 2.1, and S0(T0) from Platt's zeros via LMFDB. Provisional home, as proposed on issue #52. Theorem 1.2 is analysis; once a pipeline node states it with A(x0) as a function, this conclusion should shrink to the evaluation A(e^200000) <= 121.0360, which is what belongs on a computation node.
+> Theorem 1.2: for log x0 > 1000 and R <= 5.573412 a zero-free-region constant, E_psi(x) <= A(x0) (log x/R)^{3/2} exp(-2 sqrt(log x/R)) for all x >= x0, with A(x0) given by the paper's formula; "each pair (x0, A(x0))" of its table gives such a bound with R = 5.5666305. The row log x0 = 200000 has A = 121.0360 in v2 and v3 alike, and the proof of Corollary 1.4 uses exactly this for log x > 200000. Unlike the middle range, this quantifies over all x >= e^200000 and rests on analytic inputs, so it is traced rather than none, as DudekPlattNumerics.v1 draws the line. Edges: the zero-free region (MT.v1); the verification height H0, which enters A(x0) through B1(H0, T) (PlattTrudgian.v1); and the zero-density constants c1 = 17.4194 and c2 = 2.9089 on sigma in [0.9, 1] from Theorem 2.7 (KLN.v1). Not edges: Dudek's Perron formula under Cully-Hugill and Johnston's hypotheses, the N(T) bound of Lemma 2.1, and S0(T0) from Platt's zeros via LMFDB. Provisional home, as proposed on issue #52. FKSAsymptotic.v1.coefficient_ray gives the numerical bound A(e^200000) <= 121.0360 with K = 200000. At the printed K = 100000 this numerical inequality fails; see Solutions/FKSAsymptotic.v1/audit.py. The analytic passage from A to E_psi is still required.
+
+**Justification `bridge-from-transfer`** — bridged
+  
+  Bridged from FKSTransfer.v1.psi_classical_above_e200000 via `IEANTN/Bridges/FKSNumerics/FromTransfer.lean`.
+
+> FKSTransfer.v1.psi_classical_above_e200000 is this statement verbatim (identical fingerprint), so the bridge is the identity. Its solution proves A = 80 on the whole ray from FKSInputs.v1, MT.v1, ZetaZeroes.v1, LowZeroes.v1 and ZeroCountOpen.v1 without evaluating (5.2), then weakens to 121.0360. NOT designated: FKSInputs.v1.density_bound is none-yet (the Table 8 row falls outside the delta >= 1 hypothesis of FKS Theorem 2.7), and FKSTransfer.v1 has no receipt, so designating this would put an unjustified leaf under the row. The citation stays in force. Re-designating is a one-line change once density_bound is justified and the receipt exists.
 
 ## Limitations
 
 Recorded by the node itself, not derived.
 
-- Nothing here is proved in Lean. psi_classical_above_e200000 is asserted on the paper's authority. The middle range is recomputed in certificate/ from the paper's analytic inputs, which it takes as given. The paper's own computation was not re-run; only the Lemma 5.3 table's printed summary was checked for internal consistency.
+- Nothing here is proved in Lean directly. psi_classical_above_e200000 is asserted on the paper's authority, with a spare identity bridge from FKSTransfer.v1. The middle range is recomputed in certificate/ from the paper's analytic inputs, which it takes as given. The paper's own computation was not re-run; only the Lemma 5.3 table's printed summary was checked for internal consistency. For the separate Table 6 computation see FKSAsymptotic.v1.
 - The middle range is stated folded with the largest per-range constant, 121.096. The per-range constants are not stated, because nothing in the network consumes them.
-- psi_classical_above_e200000 is analysis, not computation, and is here provisionally: once a pipeline node states Theorem 1.2 with A(x0) as a function, it should shrink to the evaluation A(e^200000) <= 121.0360.
+- psi_classical_above_e200000 is analysis, not computation, and is here provisionally until a pipeline node states Theorem 1.2 with A(x0) as a function.
 - The middle window is closed at e^2100 although the printed lemma opens there. The proof's grid starts at b = 2100, so the endpoint is checked.
 - Both conclusions carry an explicit IEANTN.margin 0 factor. Since margin 0 = 1 they say exactly what they would say without it. They have no room for a deeper margin: the consumer's constant 121.096 is itself the largest entry of the Lemma 5.3 table, and 121.096 / 121.0360 = 1.0005 is less than margin 1 = 1.001, so raising either index breaks the assembly of the classical bound unless the constants are recomputed with more digits.
 - No novelty is claimed. The computation and the theorem are the paper's.
@@ -108,6 +120,7 @@ Recorded by the node itself, not derived.
 
 - **agent** — Done with the help of AI tools, under the direction of the author: read the proof of Lemma 5.3, Theorem 1.2 and its table in the LaTeX source of both arXiv versions, stated the two claims, and checked the Lemma 5.3 table's internal consistency in 50-digit arithmetic (see the review notes). No proof in Lean is claimed, and the paper's computation was not re-run.
 - **agent** (Claude Opus 5.5) — Wrote and ran the interval-arithmetic certificate in certificate/ (cert.py, kln_arb.py, gen_b0.py, run.py, verify.py) under the direction of Teddy Tennant, recomputed every cell from the committed record, and wrote the arb-cell-certificate justification.
+- **agent** (Claude Opus 5.5 (Anthropic)) — Added the non-designated identity bridge from FKSTransfer.v1 for the upper tail.
 
 ---
 

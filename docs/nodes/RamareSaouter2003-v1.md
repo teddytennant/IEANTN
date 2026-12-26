@@ -44,11 +44,17 @@ def prime_in_short_interval : Prop :=
 | Evidence | cited (`literature`) |
 | Sources traced | traced |
 | Assumes | nothing recorded |
-| Assumed by | [`Goldbach.v1.odd_up_to_1_1325e26`](Goldbach-v1.md#odd_up_to_1_1325e26), [`Goldbach.v1.odd_up_to_kadiri_lumley`](Goldbach-v1.md#odd_up_to_kadiri_lumley), [`Goldbach.v1.odd_up_to_ramare_saouter`](Goldbach-v1.md#odd_up_to_ramare_saouter) |
+| Assumed by | [`Goldbach.v1.odd_up_to_1_1325e26`](Goldbach-v1.md#odd_up_to_1_1325e26), [`Goldbach.v1.odd_up_to_kadiri_lumley`](Goldbach-v1.md#odd_up_to_kadiri_lumley), [`Goldbach.v1.odd_up_to_ramare_saouter`](Goldbach-v1.md#odd_up_to_ramare_saouter), [`Ramare1995.v1.theorem_1`](Ramare1995-v1.md#theorem_1), [`Ramare1995.v2.theorem_1`](Ramare1995-v2.md#theorem_1) |
 
 **Justification `ramare-saouter-paper`** — **designated** — literature, Theorem 3, p. 13
 
 > Asserted on the authority of the paper. Theorem 3 reads: 'Let x be a real number larger than 10 726 905 041. Then the interval ]x(1 - 1/28 314 000), x] contains at least one prime.' That is this conclusion, at these constants. The locator previously read "Corollary 1", taken from PrimeNumberTheoremAnd's transcription. Corollary 1 of this paper is a different statement -- 'Every odd integer > 1 not more than 1.13256 x 10^22 is a sum of at most three primes' -- which is what Goldbach.v1 cites it for, so the two nodes pointed the same label at different results. Read first hand from the published article, free from the first author's page at https://ramare-olivier.github.io/Maths/gap.pdf. See issue #271. What the result rests on, now traced from that copy: the Riemann hypothesis up to a height T_0, where the paper says 'By Wedeniwski [24], we can take T_0 = 3.33 x 10^9, but we shall only use T_0 = 3.3 x 10^9 in numerical applications. However Theorem 4 is valid for any T_0' (p. 14). No zero-free region is used: 'For so small x's, the infinite zero-free region is of course of no use' (p. 12). Also an algorithmic prime-gap search and a sieve, which are computations rather than propositions. Transcribed from PrimeNumberTheoremAnd, where it is `TMEEMT.RamareSaouter2003.has_prime_in_interval` and carries a `sorry`.
+
+**Justification `proved-v2`** — bridged
+  
+  Bridged from RamareSaouter2003.v2.prime_in_short_interval via `IEANTN/Bridges/RamareSaouter2003/V2ToV1.lean`.
+
+> The same statement, proved in Solutions/RamareSaouter2003.v2 from Kadiri and Lumley's Table 2 and the maximal prime gaps up to 4 x 10^18, in place of the paper's own argument. Not designated: v2 has no receipt yet.
 
 ## Limitations
 

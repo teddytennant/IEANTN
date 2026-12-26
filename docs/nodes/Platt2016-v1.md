@@ -46,7 +46,7 @@ def theorem_10_1 : Prop :=
 | Evidence | computation (`numerical`) |
 | Sources traced | undetermined |
 | Assumes | nothing recorded |
-| Assumed by | [`HelfgottMajorArcs.v1.theorem_1_1`](HelfgottMajorArcs-v1.md#theorem_1_1) |
+| Assumed by | [`HelfgottMajorArcs.v1.theorem_1_1`](HelfgottMajorArcs-v1.md#theorem_1_1), [`HelfgottMajorArcs.v2.theorem_1_1`](HelfgottMajorArcs-v2.md#theorem_1_1) |
 
 **Justification `platt-computation`** — **designated** — numerical, Theorem 10.1, page 3026
 

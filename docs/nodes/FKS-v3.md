@@ -38,7 +38,7 @@ def psi_bound_all_x : Prop :=
 |---|---|
 | Lean name | `FKS.v3.psi_bound_all_x` |
 | Challenge | `FKS.v3.challenge_psi_bound_all_x` |
-| Source | [Conclusions.lean](https://github.com/teorth/IEANTN/blob/main/IEANTN/Nodes/FKS/v3/Conclusions.lean#L59) |
+| Source | [Conclusions.lean](https://github.com/teorth/IEANTN/blob/main/IEANTN/Nodes/FKS/v3/Conclusions.lean#L60) |
 | Solution | [`Solutions/FKS.v3`](https://github.com/teorth/IEANTN/tree/main/Solutions/FKS.v3) |
 | Receipt | [`FKS.v3.psi_bound_all_x.json`](https://github.com/teorth/IEANTN/blob/main/receipts/FKS.v3.psi_bound_all_x.json) |
 | Evidence | verified (`lean-comparator`) |
@@ -73,7 +73,7 @@ def psi_classical_bound : Prop :=
 |---|---|
 | Lean name | `FKS.v3.psi_classical_bound` |
 | Challenge | `FKS.v3.challenge_psi_classical_bound` |
-| Source | [Conclusions.lean](https://github.com/teorth/IEANTN/blob/main/IEANTN/Nodes/FKS/v3/Conclusions.lean#L70) |
+| Source | [Conclusions.lean](https://github.com/teorth/IEANTN/blob/main/IEANTN/Nodes/FKS/v3/Conclusions.lean#L71) |
 | Solution | [`Solutions/FKS.v3`](https://github.com/teorth/IEANTN/tree/main/Solutions/FKS.v3) |
 | Receipt | [`FKS.v3.psi_classical_bound.json`](https://github.com/teorth/IEANTN/blob/main/receipts/FKS.v3.psi_classical_bound.json) |
 | Evidence | verified (`lean-comparator`) |

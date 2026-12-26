@@ -7,7 +7,7 @@ column says what a receipt is presently worth, not merely what was claimed for i
 reason a receipt has stopped standing is below, and `python scripts/ieantn.py status`
 adds the environment detail.
 
-155 node version(s), 314 conclusion(s).  1 state nothing yet.
+168 node version(s), 339 conclusion(s).  1 state nothing yet.
 
 ## Evidence
 
@@ -15,10 +15,10 @@ adds the environment detail.
 |---|---:|
 | `asserted` | 4 |
 | `bridged` | 19 |
-| `lean-comparator` | 165 |
-| `literature` | 71 |
+| `lean-comparator` | 184 |
+| `literature` | 76 |
 | `none-yet` | 23 |
-| `numerical` | 32 |
+| `numerical` | 33 |
 
 ## Nodes
 
@@ -49,7 +49,7 @@ adds the environment detail.
 | `Buthe.v1` | active | `table_2_interval_bounds` | literature | 0 | - |
 | `Buthe.v2` | awaiting-solution | `lemma_3_bounds` | refuted | 0 | #56 |
 | `Buthe.v2` | awaiting-solution | `lemma_3_positivity` | bridged | 0 | #56 |
-| `Buthe.v3` | awaiting-solution | `lemma_3_bounds` | none-yet | 0 | - |
+| `Buthe.v3` | active | `lemma_3_bounds` | lean-comparator | 0 | - |
 | `Buthe.v4` | active | `theorem_2_theta` | literature | 1 | - |
 | `Buthe.v5` | active | `lemma_3_bounds` | lean-comparator | 0 | - |
 | `Buthe.v6` | active | `lemma_3_positivity` | lean-comparator | 0 | - |
@@ -63,6 +63,11 @@ adds the environment detail.
 | `Buthe2016.v3` | awaiting-solution | `theorem_1` | literature | 0 | - |
 | `Buthe2016.v3` | awaiting-solution | `table1_theorem_1_output` | numerical | 0 | #56 |
 | `Buthe2016.v3` | awaiting-solution | `table2_theorem_1_output` | numerical | 0 | #56 |
+| `Buthe2016Psi.v1` | stub | `strong_psi` | literature | 0 | - |
+| `Buthe2016Repair.v1` | active | `exception` | lean-comparator | 0 | - |
+| `Buthe2016Repair.v1` | active | `optimal` | lean-comparator | 0 | - |
+| `Buthe2016Repair.v1` | active | `refutation` | lean-comparator | 1 | - |
+| `Buthe2016Repair.v1` | active | `repaired` | lean-comparator | 1 | - |
 | `ButheNumerics.v1` | stub | `lemma_3_constant_nonpos` | bridged | 0 | - |
 | `ButheNumerics.v1` | stub | `li_minus_pi_below_1e7` | numerical | 0 | - |
 | `ButheNumerics.v1` | stub | `lemma_3_constant_gt_at_10` | refuted | 0 | - |
@@ -76,6 +81,7 @@ adds the environment detail.
 | `ButheTheorem2.v1` | active | `theorem_2_psi` | lean-comparator | 2 | - |
 | `ButheTheorem2.v1` | active | `theorem_2_theta_lower` | lean-comparator | 2 | - |
 | `ButheTheorem2Pi.v1` | active | `theorem_2_li_minus_pi` | lean-comparator | 4 | - |
+| `ButheTheorem2Pi.v2` | active | `theorem_2_li_minus_pi` | lean-comparator | 3 | - |
 | `ButheTheorem2RiemannPi.v1` | active | `theorem_2_li_minus_riemann_pi` | lean-comparator | 3 | - |
 | `CH2.v1` | active | `corollary_1_2_psi` | lean-comparator | 13 | - |
 | `CH2.v1` | active | `corollary_1_2_lambda_sum` | lean-comparator | 13 | - |
@@ -103,6 +109,8 @@ adds the environment detail.
 | `DudekPlatt.v5` | active | `ramanujan_inequality_3159` | lean-comparator | 2 | - |
 | `DudekPlatt.v6` | active | `ramanujan_inequality_9657_8` | lean-comparator | 2 | #63 |
 | `DudekPlatt.v6` | active | `ramanujan_inequality_9393` | lean-comparator | 2 | #63 |
+| `DudekPlatt.v7` | active | `ramanujan_gap` | lean-comparator | 2 | - |
+| `DudekPlatt.v7` | active | `ramanujan_inequality_3158_442` | lean-comparator | 1 | - |
 | `DudekPlattNumerics.v1` | stub | `pi_two_sided_paper` | numerical | 0 | - |
 | `DudekPlattNumerics.v2` | active | `pi_lower_pnt` | lean-comparator | 1 | - |
 | `DudekPlattNumerics.v2` | active | `pi_upper_pnt` | lean-comparator | 1 | - |
@@ -125,10 +133,10 @@ adds the environment detail.
 | `FKS.v2` | awaiting-solution | `psi_classical_bound` | bridged | 3 | - |
 | `FKS.v3` | active | `psi_bound_all_x` | lean-comparator | 3 | #52 |
 | `FKS.v3` | active | `psi_classical_bound` | lean-comparator | 3 | #52 |
-| `FKS2.v1` | active | `corollary_14` | lean-comparator | 6 | - |
-| `FKS2.v1` | active | `corollary_22` | lean-comparator | 8 | - |
-| `FKS2.v1` | active | `corollary_23` | lean-comparator | 10 | - |
-| `FKS2.v1` | active | `corollary_26` | lean-comparator | 10 | - |
+| `FKS2.v1` | active | `corollary_14` | lean-comparator | 1 | - |
+| `FKS2.v1` | active | `corollary_22` | lean-comparator | 3 | - |
+| `FKS2.v1` | active | `corollary_23` | lean-comparator | 5 | - |
+| `FKS2.v1` | active | `corollary_26` | lean-comparator | 5 | - |
 | `FKS2.v2` | active | `proposition_13` | lean-comparator-stale | 0 | - |
 | `FKS2.v2` | active | `theorem_3` | lean-comparator-stale | 0 | - |
 | `FKS2Cor23Mid.v1` | active | `corollary_23_mid_range` | lean-comparator | 5 | - |
@@ -141,10 +149,17 @@ adds the environment detail.
 | `FKS2Numerics.v1` | stub | `corollary_23_mid_range` | numerical | 0 | - |
 | `FKS2PiFloor.v1` | active | `table6_row2_floor` | lean-comparator | 0 | #258 |
 | `FKS2ThetaFloor.v1` | active | `theta_asymp_ge_one_below_e30` | lean-comparator | 0 | #232 |
+| `FKSAsymptotic.v1` | active | `coefficient_antitone` | lean-comparator | 0 | - |
+| `FKSAsymptotic.v1` | active | `coefficient_doubling` | lean-comparator | 0 | - |
+| `FKSAsymptotic.v1` | active | `coefficient_ray` | lean-comparator | 0 | - |
+| `FKSAsymptotic.v1` | active | `coefficient_failure` | lean-comparator | 0 | - |
+| `FKSInputs.v1` | active | `perron` | literature | 0 | - |
+| `FKSInputs.v1` | active | `density_bound` | none-yet | 2 | #52 |
 | `FKSNumerics.v1` | stub | `psi_classical_mid_range` | numerical | 0 | - |
 | `FKSNumerics.v1` | stub | `psi_classical_above_e200000` | literature | 3 | - |
 | `FKSRescaling.v1` | active | `rescaled_A_exceeds_printed` | lean-comparator | 0 | - |
 | `FKSRescaling.v1` | active | `rescaled_C_is_short_of_two` | lean-comparator | 0 | - |
+| `FKSTransfer.v1` | active | `psi_classical_above_e200000` | lean-comparator | 6 | #52 |
 | `GammaAsymptotics.v1` | active | `digamma_sub_log_isBigO` | lean-comparator | 0 | - |
 | `GammaAsymptotics.v2` | active | `digamma_sub_log_isBigO_strip` | lean-comparator | 0 | #64 |
 | `Goldbach.v1` | active | `even_implies_odd` | lean-comparator | 0 | - |
@@ -153,9 +168,11 @@ adds the environment detail.
 | `Goldbach.v1` | active | `odd_up_to_ramare_saouter` | lean-comparator | 2 | - |
 | `Goldbach.v1` | active | `odd_up_to_1_1325e26` | lean-comparator | 2 | - |
 | `Goldbach.v1` | active | `odd_up_to_kadiri_lumley` | lean-comparator | 4 | - |
+| `Goldbach.v2` | active | `odd_up_to_kadiri_lumley` | lean-comparator | 2 | - |
 | `GuthMaynard2024.v1` | active | `zero_density` | literature | 0 | - |
 | `GuthMaynard2024.v1` | active | `zero_density_30_13` | bridged | 0 | - |
 | `HelfgottMajorArcs.v1` | stub | `theorem_1_1` | literature | 2 | - |
+| `HelfgottMajorArcs.v2` | active | `theorem_1_1` | lean-comparator | 2 | - |
 | `HelfgottPlatt2013.v1` | stub | `proth_ladders` | numerical | 0 | - |
 | `HelfgottPlatt2013.v1` | stub | `odd_up_to_8_875e30` | bridged | 2 | - |
 | `HelfgottPlatt2013.v2` | active | `odd_up_to_8_875e30` | lean-comparator | 2 | - |
@@ -180,6 +197,7 @@ adds the environment detail.
 | `KadiriLumley.v1` | active | `table_2` | literature | 2 | - |
 | `KadiriLumley.v2` | active | `prime_in_interval_above_exp_59` | lean-comparator | 4 | - |
 | `KadiriLumley60.v1` | active | `prime_in_interval_above_exp_60` | lean-comparator | 4 | - |
+| `KadiriLumley60.v2` | active | `prime_in_interval_above_exp_60` | lean-comparator | 4 | - |
 | `Lcm.v1` | active | `lcmUpto_not_highlyAbundant` | lean-comparator-stale | 1 | - |
 | `Lcm.v2` | active | `lcmUpto_not_highlyAbundant_of_primeGap` | lean-comparator-stale | 0 | #10 |
 | `LeanCertTheta.v1` | active | `theta_rel_error_below_599` | lean-comparator | 0 | - |
@@ -195,6 +213,7 @@ adds the environment detail.
 | `MTY.v1` | stub | `intermediate_zero_free_region` | literature | 0 | - |
 | `MontgomeryVaughan1973.v1` | stub | `theorem_2` | literature | 0 | - |
 | `OliveiraESilva2014.v1` | active | `even_up_to_4e18` | numerical | 0 | - |
+| `OliveiraESilva2014.v1` | active | `maximal_prime_gaps` | numerical | 0 | - |
 | `Patel2020.v1` | active | `zeta_one_bound` | lean-comparator | 0 | - |
 | `Patel2020.v1` | active | `cheng_graham_lemma_2` | lean-comparator | 0 | - |
 | `Patel2020.v1` | active | `cheng_graham_lemma_3` | lean-comparator | 0 | - |
@@ -211,7 +230,13 @@ adds the environment detail.
 | `PrimeInterval.v1` | active | `numericalBound_hasPrimeInInterval` | lean-comparator-stale | 0 | #53 |
 | `PrimeInterval.v1` | active | `classicalBound_hasPrimeInInterval` | lean-comparator-stale | 0 | #53 |
 | `PrimesBetweenCubes.v1` | stub | `prime_between_successive_cubes` | literature | 1 | - |
+| `Ramare1995.v1` | stub | `theorem_2` | literature | 0 | - |
+| `Ramare1995.v1` | stub | `theorem_1` | literature | 3 | - |
+| `Ramare1995.v1` | stub | `corollary` | literature | 1 | - |
+| `Ramare1995.v2` | active | `theorem_1` | lean-comparator | 3 | - |
+| `Ramare1995.v2` | active | `corollary` | lean-comparator | 1 | - |
 | `RamareSaouter2003.v1` | active | `prime_in_short_interval` | literature | 0 | - |
+| `RamareSaouter2003.v2` | active | `prime_in_short_interval` | lean-comparator | 2 | - |
 | `Richstein2001.v1` | active | `even_up_to_4e14` | numerical | 0 | - |
 | `Rosser1941.v1` | stub | `theorem_19` | literature | 0 | - |
 | `RosserSchoenfeld.v1` | stub | `zero_free_region` | literature | 0 | - |
@@ -272,7 +297,7 @@ adds the environment detail.
 | `Schoenfeld1976PsiLog.v1` | active | `psi_log_5_5a` | lean-comparator | 3 | - |
 | `Schoenfeld1976PsiLog.v1` | active | `psi_log_lower_5_5b` | lean-comparator | 3 | - |
 | `Schoenfeld1976Theorem11.v1` | active | `psi_theorem_11` | lean-comparator | 3 | #335 |
-| `Schoenfeld1976Theorem11.v1` | active | `theta_theorem_11` | lean-comparator | 5 | #335 |
+| `Schoenfeld1976Theorem11.v1` | active | `theta_theorem_11` | lean-comparator | 4 | #335 |
 | `Schoenfeld1976Theorem11.v1` | active | `psi_upper_theorem_11` | lean-comparator | 3 | #335 |
 | `Trudgian2011.v1` | stub | `integral_S_bound` | literature | 0 | - |
 | `Trudgian2016.v1` | stub | `theorem_1_theta` | literature | 2 | - |
@@ -368,48 +393,45 @@ downstream.
 
 | Conclusion | Dependants |
 |---|---:|
+| `PlattTrudgian.v1.rh_up_to` | 12 |
 | `PlattTrudgian.v1.rh_up_to_exact` | 11 |
-| `PlattTrudgian.v1.rh_up_to` | 10 |
-| `ButheNumerics.v1.eq_6_2` | 10 |
-| `Buthe.v1.theorem_2_theta_lower` | 10 |
-| `MT.v1.zero_free_region_sharpened` | 8 |
+| `ButheNumerics.v1.eq_6_2` | 11 |
+| `MT.v1.zero_free_region_sharpened` | 9 |
+| `Buthe.v1.theorem_2_theta_lower` | 9 |
 | `RosserSchoenfeld1962.v1.equation_3_35` | 7 |
+| `OliveiraESilva2014.v1.even_up_to_4e18` | 7 |
 | `FKS2.v1.corollary_14` | 7 |
 | `FKBJ.v1.rh_up_to` | 7 |
 | `Buthe2016.v1.theorem_2_psi` | 7 |
+| `ZetaZeroLocations.v1.located_0_1000` | 6 |
 | `Kadiri2005.v1.zero_free_region` | 6 |
+| `KLN.v1.subconvexity_bound` | 6 |
 | `FKS.v3.psi_classical_bound` | 6 |
 | `DudekPlatt.v3.criterion` | 6 |
 | `Buthe.v1.theorem_2_psi` | 6 |
 | `BKLNW.v2.table8_psi_bound_above` | 6 |
-| `BKLNW.v2.corollary_5_1` | 6 |
-| `BKLNW.v1.corollary_5_1` | 6 |
-| `ZetaZeroLocations.v1.located_0_1000` | 5 |
 | `ZetaLogDeriv.v1.logDeriv_functional_equation` | 5 |
+| `RamareSaouter2003.v1.prime_in_short_interval` | 5 |
 | `PlattTrudgian2021.v1.theorem_1_numerical` | 5 |
-| `KLN.v1.subconvexity_bound` | 5 |
 | `Hiary2016.v1.zeta_half_line_bound` | 5 |
 | `Buthe2016.v1.theorem_2_theta` | 5 |
+| `Buthe.v1.table_1_interval_bounds` | 5 |
+| `BKLNW.v2.corollary_5_1` | 5 |
+| `ZetaZeroes.v1.zeroes_off_axis_in_strip` | 4 |
 | `ZeroCount.v1.rvm_error_bound` | 4 |
+| `RosserSchoenfeld1962.v4.equation_3_36` | 4 |
 | `Platt2017.v1.rh_up_to` | 4 |
-| `OliveiraESilva2014.v1.even_up_to_4e18` | 4 |
 | `MT.v1.zero_free_region` | 4 |
-| `FKS2Numerics.v1.theta_asymp_ge_one_below_e30` | 4 |
-| `FKS2NuAsymp.v1.nu_asymp_e30_le` | 4 |
+| `FKSNumerics.v1.psi_classical_mid_range` | 4 |
 | `FKS2.v2.theorem_3` | 4 |
-| `FKS2.v2.proposition_13` | 4 |
 | `FKS.v1.psi_classical_bound` | 4 |
-| `Buthe.v1.table_1_interval_bounds` | 4 |
-| `BKLNW.v1.theta_error_le_one` | 4 |
 | `BKLNW.v1.table8_psi_bound` | 4 |
-| `ZetaZeroes.v1.zeroes_off_axis_in_strip` | 3 |
 | `ZetaZeroes.v1.finite_zeroes_on_compact` | 3 |
 | `ZetaZeroLocations.v1.unique_0_1000` | 3 |
 | `ZetaHadamard.v1.logDeriv_partial_fractions` | 3 |
 | `Schoenfeld1976Numerics.v1.psi_error_b23` | 3 |
 | `Richstein2001.v1.even_up_to_4e14` | 3 |
-| `RamareSaouter2003.v1.prime_in_short_interval` | 3 |
-| `FKSNumerics.v1.psi_classical_mid_range` | 3 |
+| `FKSNumerics.v1.psi_classical_above_e200000` | 3 |
 | `FKS2Numerics.v1.corollary_22_mid_range` | 3 |
 | `Buthe.v4.theorem_2_theta` | 3 |
 | `BKLNWNumerics.v1.table8_psi_bound` | 3 |
@@ -421,15 +443,19 @@ downstream.
 | `ZeroCount.v1.rvm_error_small` | 2 |
 | `Saouter1998.v1.prime_ladder` | 2 |
 | `RosserSchoenfeld1962MertensConstant.v1.series_constant_gt` | 2 |
-| `RosserSchoenfeld1962.v4.equation_3_36` | 2 |
+| `Ramare1995.v1.theorem_2` | 2 |
+| `PrimeInterval.v1.numericalBound_hasPrimeInInterval` | 2 |
 | `PlattZeroSum.v1.inv_ordinate_sum_le` | 2 |
+| `Platt2016.v1.theorem_10_1` | 2 |
 | `Platt2015.v1.rh_up_to` | 2 |
 | `MT.v2.corollary_1` | 2 |
+| `LowZeroes.v1.no_zeroes_below_first_ordinate` | 2 |
+| `KadiriLumley.v1.table_2` | 2 |
 | `KLN.v1.zero_density` | 2 |
 | `JohnstonYang.v1.corollary_1_2` | 2 |
+| `HelfgottTernary.v1.zero_count_3_95` | 2 |
 | `HelfgottPlatt2013.v1.proth_ladders` | 2 |
 | `GammaAsymptotics.v2.digamma_sub_log_isBigO_strip` | 2 |
-| `FKSNumerics.v1.psi_classical_above_e200000` | 2 |
 | `FKS2Numerics.v1.table6_row2_floor` | 2 |
 | `FKS2Numerics.v1.corollary_23_mid_range` | 2 |
 | `CotangentSeries.v1.cot_series_zeta_values` | 2 |
@@ -437,8 +463,10 @@ downstream.
 | `CH2.v2.proposition_2_4_lower` | 2 |
 | `ButheNumerics.v1.li_minus_pi_below_1e7` | 2 |
 | `Buthe2016.v1.theorem_2_li_minus_pi` | 2 |
+| `Buthe2016.v1.theorem_1_table2` | 2 |
 | `BKLNWNumerics.v1.table8_last_row` | 2 |
 | `BKLNW.v1.table8_psi_bound_above` | 2 |
+| `BKLNW.v1.corollary_5_1` | 2 |
 | `ZetaZeroLocations.v9.located_8000_9000` | 1 |
 | `ZetaZeroLocations.v9.count_8000_9000` | 1 |
 | `ZetaZeroLocations.v8.located_7000_8000` | 1 |
@@ -459,6 +487,7 @@ downstream.
 | `ZetaZeroLocations.v10.count_9000_10000` | 1 |
 | `ZetaGoodHeights.v1.theorem_10_13` | 1 |
 | `ZetaGoodHeights.v1.lemma_12_2` | 1 |
+| `ZeroCountOpen.v1.rvm_error_bound_open` | 1 |
 | `Wedeniwski.v1.rh_up_to` | 1 |
 | `Trudgian2016.v1.theorem_1_theta` | 1 |
 | `Trudgian2011.v1.integral_S_bound` | 1 |
@@ -467,19 +496,20 @@ downstream.
 | `RosserSchoenfeld1962MertensConstant.v1.correction_summable` | 1 |
 | `RosserSchoenfeld.v1.zero_free_region_classical` | 1 |
 | `Rosser1941.v1.theorem_19` | 1 |
-| `PrimeInterval.v1.numericalBound_hasPrimeInInterval` | 1 |
+| `Ramare1995.v2.theorem_1` | 1 |
+| `Ramare1995.v1.theorem_1` | 1 |
 | `PlattTrudgian2021.v1.theorem_1_classical` | 1 |
-| `Platt2016.v1.theorem_10_1` | 1 |
+| `OliveiraESilva2014.v1.maximal_prime_gaps` | 1 |
 | `MontgomeryVaughan1973.v1.theorem_2` | 1 |
 | `MTY.v1.korobov_vinogradov_region` | 1 |
 | `MTY.v1.classical_zero_free_region` | 1 |
-| `LowZeroes.v1.no_zeroes_below_first_ordinate` | 1 |
 | `KadiriLumley.v1.prime_in_interval_above_exp_60` | 1 |
 | `KadiriLumley.v1.prime_in_interval_above_exp_59` | 1 |
 | `JohnstonYang.v1.theorem_1_4_psi` | 1 |
 | `JohnstonYang.v1.theorem_1_1_table_classical` | 1 |
 | `JohnstonYang.v1.theorem_1_1` | 1 |
-| `HelfgottTernary.v1.zero_count_3_95` | 1 |
+| `FKSInputs.v1.perron` | 1 |
+| `FKSInputs.v1.density_bound` | 1 |
 | `FKS2.v1.corollary_22` | 1 |
 | `Dusart2018.v1.proposition_5_4` | 1 |
 | `Dusart2010.v1.theorem_5_2_k2_005` | 1 |
@@ -489,17 +519,19 @@ downstream.
 | `DudekPlattNumerics.v2.pi_upper_pnt` | 1 |
 | `DudekPlattNumerics.v2.pi_lower_pnt` | 1 |
 | `DudekPlattNumerics.v1.pi_two_sided_paper` | 1 |
+| `DudekPlatt.v7.ramanujan_gap` | 1 |
 | `ContourIntegration.v1.residue_theorem_rectangle` | 1 |
 | `ChebyshevNumerics.v1.psi_le_below_11723` | 1 |
 | `CH2.v1.corollary_1_3_psi` | 1 |
 | `CH2.v1.corollary_1_2_psi` | 1 |
 | `CH2.v1.corollary_1_2_lambda_sum` | 1 |
+| `ButheTheorem2.v1.theorem_2_psi` | 1 |
+| `ButheNumericsPi.v1.li_minus_pi_below_1e7` | 1 |
 | `ButheNumerics.v3.neg_lemma_3_constant_gt_at_10` | 1 |
 | `ButheNumerics.v1.li_minus_riemann_pi_below_1e7` | 1 |
-| `Buthe2016.v1.theorem_1_table2` | 1 |
+| `Buthe2016Psi.v1.strong_psi` | 1 |
 | `Buthe.v3.lemma_3_bounds` | 1 |
 | `Buthe.v2.lemma_3_positivity` | 1 |
-| `Buthe.v1.theorem_2_theta` | 1 |
 
 ## Inactive nodes
 
